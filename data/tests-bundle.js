@@ -346,6 +346,17 @@
     "partsCount": 6,
     "questionsCount": 50,
     "fileName": "data/tests/modellsatz-28.json"
+  },
+  {
+    "id": "modellsatz-29",
+    "title": "Modelltest 28 — Zertifikat B1",
+    "badge": "Modelltest 28",
+    "examTitle": "Goethe / ÖSD B1 Prüfungssimulation — Modelltest 28",
+    "examSub": "Lesen (5 Teile) & Hören (4 Teile) · Modelltest 28",
+    "timeTotal": 65,
+    "partsCount": 6,
+    "questionsCount": 60,
+    "fileName": "data/tests/modellsatz-29.json"
   }
 ];
   root.__B1_ARCHIVED_MANIFEST__ = [];
@@ -77192,6 +77203,2943 @@
                   "المذيعة",
                   "إيفا",
                   "السيد شوبرت"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "modellsatz-29",
+    "title": "Modelltest 28 — Zertifikat B1",
+    "badge": "Modelltest 28",
+    "examTitle": "Goethe / ÖSD B1 Prüfungssimulation — Modelltest 28",
+    "examSub": "Lesen (5 Teile) & Hören (4 Teile) · Modelltest 28",
+    "durationMinutes": 65,
+    "parts": [
+      {
+        "id": 1,
+        "title": "Teil 1",
+        "time": 10,
+        "instructions": "Lies den Text und die Aufgaben 1 bis 6 dazu. Wähle: Sind die Aussagen richtig oder falsch?",
+        "articles": [
+          {
+            "id": 1,
+            "title": "Marits Blog — Ein Neuanfang",
+            "body": [
+              "Hallo, alle zusammen!",
+              "So, das hier wird ein Neuanfang für meinen Blog und auch für mein Leben. Ich habe endlich beschlossen etwas zu ändern.\nIch will nicht mehr nur auf dem Sofa liegen und fernsehen.\nIch will nicht mehr faul sein und kaum Sport machen.\nIch will meinen Schmerz nicht mehr mit Essen unterdrücken.\nIch will nicht mehr dick sein.\nIch will viel unternehmen, nette Leute kennenlernen und mich endlich gern haben. Und ich muss – wohl oder übel – mehr für die Schule tun.\nIch bin mein eigenes Meisterwerk. Ich will die Einzige sein, die darüber bestimmt.\nJetzt muss ich es nur noch alles umsetzen. Das Klingeln meines Armbandes soll mich immer daran erinnern. Und heute habe ich mit all dem begonnen.",
+              "So, ich habe heute mein Startgewicht gemessen: 68 kg und das bei einer Größe von 1,56. Das muss unbedingt runter und bitte schnell. Alle sagen, dass ich übertreibe, aber ich glaube ihnen nicht.",
+              "Ich fahre nämlich in drei Wochen auf Klassenfahrt: Segeln. Bis dahin brauch ich eine Bikinifigur. Gegessen hab ich heute nur eine Scheibe Körnerbrot mit Tomatenmark und Tabasco und einen Toast mit Light-Butter. Falsch, aber was soll's? Mama hat gesagt, ich soll das bloß nicht noch mal machen. Sie will mir dabei helfen und ganz auf ausgewogene Ernährung wechseln. Die ganze Familie soll mindestens fünf kleine Mahlzeiten am Tag essen.",
+              "Sport habe ich heute auch gemacht. Zwei Stunden Tanztraining. Dort habe ich meinen potenziellen Tanzpartner kennengelernt. Er heißt Ole und ist total nett.",
+              "Ansonsten hab ich noch an meiner Facharbeit gearbeitet, ich hab jetzt eine ganze Seite. Klingt nicht viel, ich weiß, aber ich bin trotzdem stolz drauf. Das Thema war nicht so interessant, wie ich gedacht habe. Trotzdem habe ich sie nicht zur Seite gelegt, um sinnlos auf Facebook zu chatten. Insgesamt war es ein guter Tag und es ist schön, mal wieder glücklich ins Bett gehen zu können. :)",
+              "Eure Marit!"
+            ]
+          }
+        ],
+        "example": {
+          "id": 0,
+          "text": "Marit möchte ein neues Leben beginnen.",
+          "answer": "richtig"
+        },
+        "questions": [
+          {
+            "id": 1,
+            "num": 1,
+            "type": "tf",
+            "text": "Marit hat beschlossen gar nicht mehr zu lernen.",
+            "answer": "falsch"
+          },
+          {
+            "id": 2,
+            "num": 2,
+            "type": "tf",
+            "text": "In drei Wochen fährt sie mit der Schule Segeln.",
+            "answer": "richtig"
+          },
+          {
+            "id": 3,
+            "num": 3,
+            "type": "tf",
+            "text": "Marits Mutter unterstützt sie.",
+            "answer": "richtig"
+          },
+          {
+            "id": 4,
+            "num": 4,
+            "type": "tf",
+            "text": "In der Tanzschule hat Marit einen Jungen kennengelernt.",
+            "answer": "richtig"
+          },
+          {
+            "id": 5,
+            "num": 5,
+            "type": "tf",
+            "text": "Marit hat ihre Facharbeit fast fertig, weil alles so interessant war.",
+            "answer": "falsch"
+          },
+          {
+            "id": 6,
+            "num": 6,
+            "type": "tf",
+            "text": "Marit ist nach langer Zeit glücklich eingeschlafen.",
+            "answer": "richtig"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Teil 2",
+        "time": 20,
+        "instructions": "Lies den Text aus der Presse und die Aufgaben 7 bis 9 dazu. Wähle bei jeder Aufgabe die richtige Lösung a, b oder c.",
+        "instructions2": "Lies den Text aus der Presse und die Aufgaben 10 bis 12 dazu. Wähle bei jeder Aufgabe die richtige Lösung a, b oder c.",
+        "articles": [
+          {
+            "id": 1,
+            "heading": "Kunst auf den ersten Blick?",
+            "title": "Kunst auf den ersten Blick?",
+            "source": "aus einer österreichischen Zeitung",
+            "body": [
+              "Sie meinte es gut und richtete großen Schaden an: N Eine Putzfrau hat in einer Galerie in der italienischen Stadt Bari Kunstwerke im Wert von 10.000 Euro weggeworfen — die Frau hielt sie für Müll. Das kann allerdings auch passieren, denn die Kunstwerke bestanden in diesem Fall aus Zeitungen, Keks-Stücken und Pappkartons, die auf dem Boden lagen.",
+              "Das ist übrigens nicht das erste Mal, dass eine fleißige Reinigungskraft teure Kunstwerke entsorgte: Der bekannteste Fall ist die „Fettecke“ des berühmten Künstlers Joseph Beuys. Er ist bekannt dafür, dass seine Werke nicht auf den ersten Blick als Kunst erkennbar sind. Beuys hatte in einem Raum in der Düsseldorfer Kunstakademie fünf Kilogramm Butter an die Wand geschmiert. Später entfernte der Hausmeister das Werk einfach von der Wand. Die Butter war alt geworden und stank.",
+              "Das Ende der „Fettecke“ machte dieses Werk zu einer der bekanntesten Arbeiten des Künstlers. Die Arbeit wirkte provozierend und führte zu Diskussionen über die Frage, was als Kunst angesehen werden könne. Später benutzte die Werbeindustrie dieses Ereignis, um Werbung für ein Putzmittel zu machen."
+            ]
+          }
+        ],
+        "example": {
+          "id": 0,
+          "text": "In einer Galerie in Bari ...",
+          "options": [
+            "befinden sich Kunstwerke im Wert von 10.000 Euro.",
+            "hat eine Putzfrau Kunstwerke zerstört.",
+            "wird Müll ausgestellt."
+          ],
+          "answer": 1
+        },
+        "questions": [
+          {
+            "id": 7,
+            "num": 7,
+            "type": "mcq",
+            "text": "In diesem Text geht es um ...",
+            "options": [
+              "Kunst, die man sofort als Kunst erkennt.",
+              "eine Putzfrau, die auch Künstlerin ist.",
+              "ungewöhnliche Kunstwerke."
+            ],
+            "answer": 2
+          },
+          {
+            "id": 8,
+            "num": 8,
+            "type": "mcq",
+            "text": "Joseph Beuys ...",
+            "options": [
+              "isst gern Butter.",
+              "hat ein Kunstwerk aus Butter hergestellt.",
+              "arbeitete mit dem Hausmeister zusammen."
+            ],
+            "answer": 1
+          },
+          {
+            "id": 9,
+            "num": 9,
+            "type": "mcq",
+            "text": "Es gab viele Diskussionen ...",
+            "options": [
+              "über Kunst.",
+              "mit dem Hausmeister.",
+              "über fette Künstler."
+            ],
+            "answer": 0
+          }
+        ],
+        "articles2": [
+          {
+            "id": 2,
+            "heading": "Die Chance im Ausland",
+            "title": "Die Chance im Ausland",
+            "source": "aus einem deutschen Online-Magazin",
+            "body": [
+              "Den Realschulabschluss hatte sie gerade in der Tasche - aber eine Idee, wie es nach der Schule weitergehen sollte, hatte Sarah Lehmann aus Cuxhaven, 17, nicht. Kein Wunder: Eine Ausbildung wollte sie nicht machen, und ein Gymnasium kam für Sarah nicht in Frage. Schließlich entschloss sie sich, ein Jahr im Ausland zu verbringen: In Spanien zur Schule zu gehen und neue Erfahrungen zu sammeln - das war ihr Plan.",
+              "So wie Sarah entscheiden sich jedes Jahr in Deutschland Hunderte von Schülern: Sie leben für einige Monate im Ausland und besuchen Schulen oder Internate in England, Frankreich oder Italien. Bei der Vermittlung von Schulen und Gastfamilien helfen verschiedene Organisationen. Für viele Schüler ist das die perfekte Möglichkeit, eine Sprache schnell und gut zu lernen. „Am Anfang habe ich fast gar nichts verstanden“, erzählt Sarah. „Aber nach drei Monaten konnte ich mich gut verständigen.“ Dass sie in einer Gastfamilie wohnt, macht alles leichter. Da fühlt sie sich richtig zu Hause und lernt so das Leben in Barcelona kennen. „Ich kann so ein Auslandsjahr nur weiterempfehlen“, sagt sie mit einem Lächeln im Gesicht."
+            ]
+          }
+        ],
+        "questions2": [
+          {
+            "id": 10,
+            "num": 10,
+            "type": "mcq",
+            "text": "In diesem Text geht es darum, dass zahlreiche Jugendliche ...",
+            "options": [
+              "nach dem Realschulabschluss nach Spanien wollen.",
+              "die Chance haben, ein ganzes Jahr im Ausland zu leben.",
+              "im Ausland nicht gern bei Gastfamilien wohnen."
+            ],
+            "answer": 1
+          },
+          {
+            "id": 11,
+            "num": 11,
+            "type": "mcq",
+            "text": "Viele deutsche Schüler ...",
+            "options": [
+              "können im Ausland in die Schule gehen.",
+              "wollen die Sprache des Gastlandes nicht lernen.",
+              "wohnen mindestens drei Monate in Barcelona."
+            ],
+            "answer": 0
+          },
+          {
+            "id": 12,
+            "num": 12,
+            "type": "mcq",
+            "text": "Sarah Lehmann ist der Meinung, dass ...",
+            "options": [
+              "so ein Auslandsjahr nicht für alle geeignet ist.",
+              "das Leben mit einer Gastfamilie anstrengend ist.",
+              "sich so eine Erfahrung lohnt."
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Teil 3",
+        "time": 10,
+        "instructions": "Lies die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschsprachigen Medien. Wähle: Welche Anzeige passt zu welcher Situation? Du kannst jede Anzeige nur einmal verwenden. Die Anzeige aus dem Beispiel kannst du nicht mehr verwenden. Für eine Situation gibt es keine passende Anzeige. In diesem Fall schreibe 0.",
+        "situationContext": "Für deine Freunde und Bekannten ist Sport in ihrem Alltag wichtig. Sie suchen passende Angebote für ihre sportliche Betätigung.",
+        "example": {
+          "id": 0,
+          "text": "Max fährt Skateboard und will sich in den Sommerferien intensiv damit beschäftigen.",
+          "answer": "i"
+        },
+        "adsFormatted": [
+          {
+            "code": "a",
+            "title": "SPORT-MODE MARLEN",
+            "text": "Wanderbekleidung - Trachtenbekleidung —\nGeschenkartikel - Spielwaren — Drogerie —\nTabak - Zeitungen\nOberbozen, Tel. 0471 345255\nmodemarlen@dnet.it",
+            "html": "<strong>SPORT-MODE MARLEN</strong><br>Wanderbekleidung - Trachtenbekleidung —<br>Geschenkartikel - Spielwaren — Drogerie —<br>Tabak - Zeitungen<br>Oberbozen, Tel. 0471 345255<br>modemarlen@dnet.it"
+          },
+          {
+            "code": "b",
+            "title": "Jugendrad",
+            "text": "24 Zoll, selten gefahren, 5-Gang, Shimano,\ndunkelblau, 130,- €, Tel. 0897659435",
+            "html": "<strong>Jugendrad</strong><br>24 Zoll, selten gefahren, 5-Gang, Shimano,<br>dunkelblau, 130,- €, Tel. 0897659435"
+          },
+          {
+            "code": "c",
+            "title": "Suche Rennrad",
+            "text": "\" und reparaturbedürftig, gegen ON\nAbholung, Tel. 08104-589654",
+            "html": "<strong>Suche Rennrad</strong><br>\" und reparaturbedürftig, gegen ON<br>Abholung, Tel. 08104-589654"
+          },
+          {
+            "code": "d",
+            "title": "Schalke-Fan und Fußball-Sammler",
+            "text": "sucht alte Eintrittskarten,\nSammelbilder, / er\nStadionzeitungen u. (En)\nProgramme vor 1980 / or F\nY\nTel. 0421/6959124",
+            "html": "<strong>Schalke-Fan und Fußball-Sammler</strong><br>sucht alte Eintrittskarten,<br>Sammelbilder, / er<br>Stadionzeitungen u. (En)<br>Programme vor 1980 / or F<br>Y<br>Tel. 0421/6959124"
+          },
+          {
+            "code": "e",
+            "title": "Donna FS 1.0",
+            "text": "voll gefedertes Damen-Mountainbike\nMagura MT2 hydrl. Scheibenbremse\n30 Gang Kettenschaltung\nContinental X-King Bereifung\n1.599,-€\nRadwelt\n86153 Augsburg\nProviantbachstraße\nMo bis Sa 10-20 Uhr",
+            "html": "<strong>Donna FS 1.0</strong><br>voll gefedertes Damen-Mountainbike<br>Magura MT2 hydrl. Scheibenbremse<br>30 Gang Kettenschaltung<br>Continental X-King Bereifung<br>1.599,-€<br>Radwelt<br>86153 Augsburg<br>Proviantbachstraße<br>Mo bis Sa 10-20 Uhr"
+          },
+          {
+            "code": "f",
+            "title": "München mit dem Fahrrad erkunden",
+            "text": "700 km gekennzeichnete Radwege laden ein,\nMünchen mit dem Fahrrad zu erkunden. U\nUnd wenn der Weg zu lang wird, darfst //\ndu dein Fahrrad mit einer entsprechenden Fahrkarte in\nden gekennzeichneten S- und U-Bahnen mitnehmen.\nMünchen, Stadtjugendamt\nInfos: Zentralländstraße 28, Tel. 089 23615050",
+            "html": "<strong>München mit dem Fahrrad erkunden</strong><br>700 km gekennzeichnete Radwege laden ein,<br>München mit dem Fahrrad zu erkunden. U<br>Und wenn der Weg zu lang wird, darfst //<br>du dein Fahrrad mit einer entsprechenden Fahrkarte in<br>den gekennzeichneten S- und U-Bahnen mitnehmen.<br>München, Stadtjugendamt<br>Infos: Zentralländstraße 28, Tel. 089 23615050"
+          },
+          {
+            "code": "g",
+            "title": "Taekwondo",
+            "text": "Spielerisch werden die\nGrundtechniken und\nGrundhaltungen der traditionellen\nkoreanischen Kampfsportkunst\nerlernt. Kraft und Konzentration treffen\nauf Spaß und Action!\nOrt: Haidhausen, Einsteinstr. 90\nTermin: Dienstag 15-16 Uhr\nEvangelischer Jugendhilfeverbund\nMünchen",
+            "html": "<strong>Taekwondo</strong><br>Spielerisch werden die<br>Grundtechniken und<br>Grundhaltungen der traditionellen<br>koreanischen Kampfsportkunst<br>erlernt. Kraft und Konzentration treffen<br>auf Spaß und Action!<br>Ort: Haidhausen, Einsteinstr. 90<br>Termin: Dienstag 15-16 Uhr<br>Evangelischer Jugendhilfeverbund<br>München"
+          },
+          {
+            "code": "h",
+            "title": "Outdoor Triathlon",
+            "text": "Beim Outdoor Triathlon sind die Disziplinen\nBogenschießen, Mountainbike Parcours und\nTragerlklettern möglich. Natürlich stehen an\njeder Station erfahrene Übungsleiter bereit,\num euch die richtige Technik zu zeigen, euch\nzu sichern und euch vielleicht auch den einen\noder anderen Tipp vom Profi zu geben.\nKlettergurt, Helm, Pfeil und Bogen oder\nMountainbikes werden kostenfrei\nbereitgestellt.\nTeilnehmen kann jeder\nab 8 Jahren. Te Sm\nSo 7. Juli, Königsplatz\nwww.muenchner-sportfestival.de",
+            "html": "<strong>Outdoor Triathlon</strong><br>Beim Outdoor Triathlon sind die Disziplinen<br>Bogenschießen, Mountainbike Parcours und<br>Tragerlklettern möglich. Natürlich stehen an<br>jeder Station erfahrene Übungsleiter bereit,<br>um euch die richtige Technik zu zeigen, euch<br>zu sichern und euch vielleicht auch den einen<br>oder anderen Tipp vom Profi zu geben.<br>Klettergurt, Helm, Pfeil und Bogen oder<br>Mountainbikes werden kostenfrei<br>bereitgestellt.<br>Teilnehmen kann jeder<br>ab 8 Jahren. Te Sm<br>So 7. Juli, Königsplatz<br>www.muenchner-sportfestival.de"
+          },
+          {
+            "code": "i",
+            "title": "skaterfeeling",
+            "text": "Angebote:\n- Umfangreiche Lauffläche\n- 400-m-Bahn\n- Fun Parks mit vielen Hindernissen: Halfpipe, Mini Ramp, Quarterpipe, Fun Box\nu.v.m.\nEis- und Funsportzentrum Ost\nvom 27.4. bis 15.9.\nStaudingerstraße 17,81735 München\nÖffnungszeiten:\nMontag bis Freitag 9.00-21.30 Uhr, Samstag,\nSonn- u. Feiertage 11.30-21.30 Uhr\nAgnes-Bernauer-Str.241, 81241 München\nerreichbar mit Tram 19 oder Bus 57\nwww.sport-muenchen.de",
+            "html": "<strong>skaterfeeling</strong><br>Angebote:<br>- Umfangreiche Lauffläche<br>- 400-m-Bahn<br>- Fun Parks mit vielen Hindernissen: Halfpipe, Mini Ramp, Quarterpipe, Fun Box<br>u.v.m.<br>Eis- und Funsportzentrum Ost<br>vom 27.4. bis 15.9.<br>Staudingerstraße 17,81735 München<br>Öffnungszeiten:<br>Montag bis Freitag 9.00-21.30 Uhr, Samstag,<br>Sonn- u. Feiertage 11.30-21.30 Uhr<br>Agnes-Bernauer-Str.241, 81241 München<br>erreichbar mit Tram 19 oder Bus 57<br>www.sport-muenchen.de"
+          },
+          {
+            "code": "j",
+            "title": "Mike's Bike Rentals",
+            "text": "Mehr sehen - Sightseeing genießen ohne Stress! 8\nMünchen auf einem bequemen Cruiser-Fahrrad i\ni Fahrradverleih am Hofbräuhaus i\n 5E + 2€ pro Stunde inklusive Touren-Karte\nUnser Service: Ein Top-Stadtplan mit Routenvorschlägen\n und Sightseeing-Highlights. “\ntäglich geöffnet von 10.00-20.00 Un, BLZ:\nTel. 07172 8520660",
+            "html": "<strong>Mike's Bike Rentals</strong><br>Mehr sehen - Sightseeing genießen ohne Stress! 8<br>München auf einem bequemen Cruiser-Fahrrad i<br>i Fahrradverleih am Hofbräuhaus i<br> 5E + 2€ pro Stunde inklusive Touren-Karte<br>Unser Service: Ein Top-Stadtplan mit Routenvorschlägen<br> und Sightseeing-Highlights. “<br>täglich geöffnet von 10.00-20.00 Un, BLZ:<br>Tel. 07172 8520660"
+          }
+        ],
+        "questions": [
+          {
+            "id": 13,
+            "num": 13,
+            "type": "match",
+            "text": "Der 13-jährige Jan möchte sich ein gebrauchtes Fahrrad kaufen, das aber in gutem Zustand ist.",
+            "answer": "b"
+          },
+          {
+            "id": 14,
+            "num": 14,
+            "type": "match",
+            "text": "Sofies ältere Schwester macht gern Fahrradtouren in den Bergen und sucht ein neues Fahrrad.",
+            "answer": "e"
+          },
+          {
+            "id": 15,
+            "num": 15,
+            "type": "match",
+            "text": "Jonas macht am liebsten Radsport. Er sucht eine Möglichkeit seinen Lieblingssport mit weiteren Sportarten zu verbinden.",
+            "answer": "h"
+          },
+          {
+            "id": 16,
+            "num": 16,
+            "type": "match",
+            "text": "Antonia interessiert sich für Kampfsport. Da sie unter der Woche wenig Zeit hat, sucht sie einen Kurs am Wochenende.",
+            "answer": "0"
+          },
+          {
+            "id": 17,
+            "num": 17,
+            "type": "match",
+            "text": "Felix wohnt in München und möchte mit seinen Freunden längere Radtouren machen.",
+            "answer": "f"
+          },
+          {
+            "id": 18,
+            "num": 18,
+            "type": "match",
+            "text": "Tobias' Mutter ist seit Kurzem in einem Wanderverein und braucht geeignete Kleidung.",
+            "answer": "a"
+          },
+          {
+            "id": 19,
+            "num": 19,
+            "type": "match",
+            "text": "Lukas hat Freunde aus Köln zu Besuch, die sehr sportlich sind. Seine Freunde wollen sich Fahrräder mieten und die Stadt kennenlernen.",
+            "answer": "j"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Teil 4",
+        "time": 15,
+        "instructions": "Lies die Texte 20 bis 26. Wähle: Ist die Person dafür, dass Delfine im Zoo leben?",
+        "situationContext": "In einer Zeitschrift liest du Meinungen zu der Frage, ob ein Zoo Delfine in einem Delfinarium halten darf.",
+        "example": {
+          "id": 0,
+          "who": "Alice, 17 Jahre, Schwäbisch Hall",
+          "text": "Im Delfinarium kümmert man sich um die Delfi- * ne, wenn sie krank werden. In der Wildnis haben schwache Tiere keine Chance zu überleben. Viele landen in Fischernetzen und können nicht wieder frei kommen. Da sie nicht mehr an die Meeresoberfläche kommen können, um Luft zu holen, sterben sie qualvoll.",
+          "answer": "ja"
+        },
+        "letters": [
+          {
+            "id": 20,
+            "num": 20,
+            "who": "Friedrich, 47 Jahre, Weimar",
+            "text": "Delfine im Zoo sind wichtig für die Forschung. Fast alles, was wir über Delfine wissen, stammt aus Studien, die in Zoos gemacht wurden. Wenn jetzt irgendwo ein Delfin strandet, wissen Tierärzte sofort, wie sie ihm helfen können. Aber nur, weil wir die Tiere in Delfinarien erforscht haben.",
+            "answer": "ja"
+          },
+          {
+            "id": 21,
+            "num": 21,
+            "who": "Timothy, 16 Jahre, Schaffhausen",
+            "text": ") Ich habe gesehen, wie wenig Platz in den Pools ist. In keinem Delfinarium der Welt können die Tiere ungestört tauchen oder minutenlang geradeaus schwimmen. Dafür ist einfach nicht genug Platz. Außerdem haben Delfine ein Echosystem, womit sie unter Wasser Entfernungen erkennen und zurechtkommen. Das funktioniert im Delfinarium nicht, weil die Signale ständig von den Wänden zurückgeworfen werden, sodass die Tiere total durcheinander kommen, manche werden davon auch krank.",
+            "answer": "nein"
+          },
+          {
+            "id": 22,
+            "num": 22,
+            "who": "Kathi, 16 Jahre, Wien",
+            "text": ") Ich finde es sinnvoll, Delfine im Zoo zu halten. Denn mit ihrer Hilfe können die Besucher auf die Verschmutzung der Meere aufmerksam gemacht werden. Wir hören immer wieder, dass der natürliche Lebensraum dieser Tiere in Gefahr ist. Wenn man diese intelligenten Tiere sieht, versteht man das viel eher, als wenn man trockene Statistiken liest über Müll und Lärm in den Ozeanen.",
+            "answer": "ja"
+          },
+          {
+            "id": 23,
+            "num": 23,
+            "who": "Antonia, 14 Jahre, Halle",
+            "text": "Ich werde immer traurig, wenn ich sehe oder lese, dass in manchen Delfinarien die Tiere sogar Tricks vorführen müs- * sen, wie z.B. mit Bällen spielen oder kleine Boote ziehen, in s denen Kinder sitzen. Das hat nichts mit ihrem Leben in ihrer natürlichen Umgebung zu tun. :",
+            "answer": "nein"
+          },
+          {
+            "id": 24,
+            "num": 24,
+            "who": "Eva, 32 Jahre, Duisburg",
+            "text": "Ich bin Tierpflegerin und muss sagen, dass wir das Verhalten der Delfine genau beobachten: Sie spielen miteinander “ und wirken völlig entspannt. Wir untersuchen die Delfine und - stellen fest, wie viel vom Stresshormon Cortisol im Körper zu - finden ist. Wir kennen unsere Tiere und merken sofort, wenn es ein Problem geben sollte. Unseren Tieren geht es gut und sie haben genauso viel Spaß wie unsere Besucher. :",
+            "answer": "ja"
+          },
+          {
+            "id": 25,
+            "num": 25,
+            "who": "Ben, 25 Jahre, Lübeck",
+            "text": "Delfine sind intelligente Tiere. Auf so engem Raum wird - ihnen schnell langweilig. Was passiert, wenn zwei Delfine, die i im Zoo zusammenleben, sich nicht verstehen? Ich habe gehört, dass sie dann miteinander kämpfen. Im offenen Meer 3 würde der Schwächere irgendwann wegschwimmen und sich 5 zurückziehen. In einem Betonbecken ist das nicht möglich. .",
+            "answer": "nein"
+          },
+          {
+            "id": 26,
+            "num": 26,
+            "who": "Tizia, 19 Jahre, Flensburg",
+            "text": "Der Auftrag von Zoos ist eigentlich die Vermittlung von & Informationen über die Tiere: wie sie sich ernähren, was sie s . fressen und wie sie sich gegenüber Feinden verhalten. Doch * im Zoo sieht der Alltag anders aus: Die Delfine jagen ihr Futter 5 nicht selbst, sie bekommen es jeden Tag zur gleichen Zeit. Das Ist alles andere als natürlich. .",
+            "answer": "nein"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Teil 5",
+        "time": 10,
+        "instructions": "Lies die Aufgaben 27 bis 30 und den Text dazu. Wähle bei jeder Aufgabe die richtige Lösung a, b oder c.",
+        "situationContext": "Du bist neu in der Schule und möchtest wissen, wie man sich dort richtig verhält.",
+        "articles": [
+          {
+            "id": 1,
+            "title": "Schul- und Pausenordnung der Hauptschule Riemke",
+            "body": [
+              "Wir alle möchten einander an unserer Schule mit <strong>Respekt</strong>, <strong>Offenheit</strong> und <strong>Toleranz</strong> begegnen und jeden Menschen ungeachtet seiner Herkunft und Religion willkommen heißen. Es ist notwendig, dass wir einander achten."
+            ],
+            "sections": [
+              {
+                "title": "Verhalten in der Schule",
+                "items": [
+                  "Die <strong>Sauberkeit</strong> und der <strong>Erhalt unserer Schule</strong> sind uns besonders wichtig. Bitte achte auch du darauf.",
+                  "Wer <strong>Sachen beschädigt</strong>, muss für den Schaden bezahlen. Bei mutwilliger Zerstörung ist mit Strafmaßnahmen zu rechnen.",
+                  "<strong>Regenpausen</strong> werden durch das Hupsignal angekündigt. Alle Schülerinnen und Schüler bleiben im Erdgeschoss.",
+                  "Die <strong>Lehreraufsicht</strong> wird von je zwei Schülerinnen und Schülern der Abgangsklassen unterstützt. Der Wechsel der helfenden Schüler ist wöchentlich. Die Schüler tragen als Erkennungszeichen Bänder.",
+                  "Der <strong>Gebrauch von Handys und elektronischen Geräten ist</strong> während der gesamten Schulzeit <strong>untersagt</strong>. Für Notfälle steht das <strong>Schultelefon</strong> im Sekretariat zur Verfügung."
+                ]
+              },
+              {
+                "title": "Pausenordnung",
+                "items": [
+                  "In den <strong>5-Minuten-Pausen</strong> bleiben alle im Klassenraum, es sei denn, sie müssen den Raum wechseln oder zur Toilette gehen.",
+                  "Mit dem <strong>Blinkzeichen</strong> gehen alle in die Unterrichtsräume. Erst jetzt wird der Weg zur Sporthalle bzw. zum Schwimmbad freigegeben.",
+                  "Alle Schülerinnen und Schüler verlassen in den <strong>großen Pausen</strong> aus gesundheitlichen und versicherungstechnischen Gründen die Klassenräume.",
+                  "Die <strong>Klassenräume</strong> sind in der Pause zugeschlossen und können erst am Ende der Pause von dem Aufsicht führenden Lehrer wieder geöffnet werden.",
+                  "Die <strong>Pausen</strong> können auf den Schulhöfen, im und vor dem BOHA-Café, in der Bücherei und in der Aula verbracht werden."
+                ]
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": 27,
+            "num": 27,
+            "type": "mcq",
+            "text": "Wer in der Schule etwas kaputt macht, ...",
+            "options": [
+              "muss im Gebäude bleiben.",
+              "muss nichts bezahlen.",
+              "ist finanziell für den Schaden verantwortlich."
+            ],
+            "answer": 2
+          },
+          {
+            "id": 28,
+            "num": 28,
+            "type": "mcq",
+            "text": "In der großen Pause ...",
+            "options": [
+              "ist es den Schülern erlaubt, auch im Café zu sitzen.",
+              "darf man sich nur auf dem Schulhof aufhalten.",
+              "muss man in der Bücherei Hausaufgaben machen."
+            ],
+            "answer": 0
+          },
+          {
+            "id": 29,
+            "num": 29,
+            "type": "mcq",
+            "text": "Die Hauptschule Riemke ...",
+            "options": [
+              "dürfen Schüler aus allen Ländern und mit allen Religionen besuchen.",
+              "darf nur von Schülern einer bestimmten Religion besucht werden.",
+              "darf nur bestimmte Schüler aufnehmen."
+            ],
+            "answer": 0
+          },
+          {
+            "id": 30,
+            "num": 30,
+            "type": "mcq",
+            "text": "Die Klassenräume müssen ...",
+            "options": [
+              "in der Pause sauber gehalten werden.",
+              "von den Lehrern nach der Pause aufgemacht werden.",
+              "in den Pausen offen bleiben."
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Hören",
+        "badge": "Modul Hören · 40 Min.",
+        "isHoren": true,
+        "time": 40,
+        "instructions": "Das Modul Hören besteht aus vier Teilen. Höre die Texte genau an und löse die Aufgaben 1 bis 30.",
+        "audioSrc": "audio/modellsatz-29-hoeren.mp3",
+        "audioFallbacks": [
+          "audio/modellsatz-29-hoeren.mp3"
+        ],
+        "audioChapters": [
+          {
+            "time": 0,
+            "start": 0,
+            "end": 116,
+            "label": "00:00 Teil 1 (Beispiel · 2x)",
+            "part": 1,
+            "title": "Teil 1 · Beispiel (2x hören)"
+          },
+          {
+            "time": 116,
+            "start": 116,
+            "end": 684,
+            "label": "01:56 Teil 1 (Texte 1–5 · 2x)",
+            "part": 1,
+            "title": "Teil 1 · Fünf kurze Texte (2x hören)"
+          },
+          {
+            "time": 684,
+            "start": 684,
+            "end": 999,
+            "label": "11:24 Teil 2 (Fertigprodukte · 1x)",
+            "part": 2,
+            "title": "Teil 2 · Präsentation über Fertigprodukte (1x hören)"
+          },
+          {
+            "time": 999,
+            "start": 999,
+            "end": 1282,
+            "label": "16:39 Teil 3 (Gespräch im Café · 1x)",
+            "part": 3,
+            "title": "Teil 3 · Gespräch im Café: Leonie & Nina (1x hören)"
+          },
+          {
+            "time": 1282,
+            "start": 1282,
+            "end": 1806,
+            "label": "21:22 Teil 4 (Diskussion: Ehrlichkeit · 1. Durchgang)",
+            "part": 4,
+            "title": "Teil 4 · Radiodiskussion „Morgens ehrlicher?“ (1. Durchgang)"
+          },
+          {
+            "time": 1806,
+            "start": 1806,
+            "end": 2240,
+            "label": "30:06 Teil 4 (Diskussion: Ehrlichkeit · 2. Durchgang)",
+            "part": 4,
+            "title": "Teil 4 · Radiodiskussion „Morgens ehrlicher?“ (2. Durchgang)"
+          }
+        ],
+        "horenSections": [
+          {
+            "id": 1,
+            "partNumber": 1,
+            "title": "Teil 1: Fünf kurze Texte",
+            "badge": "Aufgaben 1 bis 10",
+            "desc": "Du hörst nun fünf kurze Texte. Du hörst jeden Text zweimal. Zu jedem Text löse zwei Aufgaben.",
+            "intro": "Du hörst nun fünf kurze Texte. Du hörst jeden Text zweimal. Zu jedem Text löse zwei Aufgaben. Wähle bei jeder Aufgabe die richtige Lösung. Lies zuerst das Beispiel. Dazu hast du 10 Sekunden Zeit.",
+            "context": "Alltagssituationen: Durchsage im Flugzeug, Mobilbox-Nachricht von Nele, Radio-Verkehrsinfo zur Zürcher Fasnacht, Radiowerbung für das Jugendcamp im Lammertal, automatische Telefonauskunft der Stadtbücherei Emden.",
+            "example": {
+              "ex01": {
+                "num": "01",
+                "text": "Im Schwimmbad muss etwas repariert werden.",
+                "answer": "richtig"
+              },
+              "ex02": {
+                "num": "02",
+                "text": "Der Schwimmunterricht ...",
+                "options": [
+                  "findet am Mittwoch statt.",
+                  "fällt nächste Woche aus.",
+                  "hat noch nicht begonnen."
+                ],
+                "answer": 1
+              }
+            },
+            "questions": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": 2,
+            "partNumber": 2,
+            "title": "Teil 2: Präsentation über Fertigprodukte",
+            "badge": "Aufgaben 11 bis 15",
+            "desc": "Du hörst nun einen Text. Du hörst den Text einmal. Dazu löse fünf Aufgaben. Wähle bei jeder Aufgabe die richtige Lösung a, b oder c.",
+            "intro": "Du hörst nun einen Text. Du hörst den Text einmal. Dazu löse fünf Aufgaben. Wähle bei jeder Aufgabe die richtige Lösung a, b oder c. Lies jetzt die Aufgaben 11 bis 15. Dazu hast du 60 Sekunden Zeit.",
+            "context": "Im Rahmen der Informationstage über gesundes Essen siehst du dir eine Präsentation über Fertigprodukte an.",
+            "questions": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "id": 3,
+            "partNumber": 3,
+            "title": "Teil 3: Gespräch im Café",
+            "badge": "Aufgaben 16 bis 22",
+            "desc": "Du hörst nun ein Gespräch. Du hörst das Gespräch einmal. Dazu löse sieben Aufgaben. Wähle: Sind die Aussagen richtig oder falsch?",
+            "intro": "Du hörst nun ein Gespräch. Du hörst das Gespräch einmal. Dazu löse sieben Aufgaben. Wähle: Sind die Aussagen richtig oder falsch? Lies jetzt die Aufgaben 16 bis 22. Dazu hast du 60 Sekunden Zeit.",
+            "context": "Du sitzt im Café und hörst, wie sich zwei Mädchen, Leonie und Nina, über Mode unterhalten.",
+            "questions": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22
+            ]
+          },
+          {
+            "id": 4,
+            "partNumber": 4,
+            "title": "Teil 4: Diskussion „Sind wir morgens ehrlicher als abends?“",
+            "badge": "Aufgaben 23 bis 30",
+            "desc": "Du hörst nun eine Diskussion. Du hörst die Diskussion zweimal. Dazu löse acht Aufgaben. Ordne die Aussagen zu: Wer sagt was?",
+            "intro": "Du hörst nun eine Diskussion. Du hörst die Diskussion zweimal. Dazu löse acht Aufgaben. Ordne die Aussagen zu: Wer sagt was? Lies jetzt die Aussagen 23 bis 30. Dazu hast du 60 Sekunden Zeit.",
+            "context": "Die Moderatorin des Jugendmagazins spricht mit Professor Faltenbacher und der Studentin Luzia Pfnür über eine Studie zum Thema: „Sind wir morgens ehrlicher als abends?“",
+            "speakers": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "example": {
+              "num": "0",
+              "text": "Die Neurobiologie untersucht Menschen und ihr Verhalten.",
+              "options": [
+                "Moderatorin",
+                "Herr Faltenbacher",
+                "Luzia"
+              ],
+              "answer": 1
+            },
+            "questions": [
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "h1",
+            "num": 1,
+            "type": "tf",
+            "text": "Das Flugzeug landet auf einem anderen Flughafen als geplant.",
+            "answer": "richtig",
+            "audioStart": 116,
+            "teilPart": 1,
+            "textNum": 1
+          },
+          {
+            "id": "h2",
+            "num": 2,
+            "type": "mcq",
+            "text": "Es ist schlechtes Wetter ...",
+            "options": [
+              "in Frankfurt.",
+              "am Flughafen Köln-Bonn.",
+              "an mehreren Flughäfen."
+            ],
+            "answer": 1,
+            "audioStart": 116,
+            "teilPart": 1,
+            "textNum": 1
+          },
+          {
+            "id": "h3",
+            "num": 3,
+            "type": "tf",
+            "text": "Die zwei Mädchen haben Klavierstunde.",
+            "answer": "falsch",
+            "audioStart": 225,
+            "teilPart": 1,
+            "textNum": 2
+          },
+          {
+            "id": "h4",
+            "num": 4,
+            "type": "mcq",
+            "text": "Nele möchte mit Lisa ...",
+            "options": [
+              "einkaufen gehen.",
+              "auf eine Party gehen.",
+              "Klavier üben."
+            ],
+            "answer": 0,
+            "audioStart": 225,
+            "teilPart": 1,
+            "textNum": 2
+          },
+          {
+            "id": "h5",
+            "num": 5,
+            "type": "tf",
+            "text": "Wegen der Fastnacht gibt es Änderungen im Tramverkehr.",
+            "answer": "richtig",
+            "audioStart": 340,
+            "teilPart": 1,
+            "textNum": 3
+          },
+          {
+            "id": "h6",
+            "num": 6,
+            "type": "mcq",
+            "text": "Zwischen Hardplatz und Klusplatz fährt ...",
+            "options": [
+              "Linie 8.",
+              "Linie 4.",
+              "Linie 2."
+            ],
+            "answer": 0,
+            "audioStart": 340,
+            "teilPart": 1,
+            "textNum": 3
+          },
+          {
+            "id": "h7",
+            "num": 7,
+            "type": "tf",
+            "text": "Im Jugendcamp kann man lernen und Sport treiben.",
+            "answer": "falsch",
+            "audioStart": 455,
+            "teilPart": 1,
+            "textNum": 4
+          },
+          {
+            "id": "h8",
+            "num": 8,
+            "type": "mcq",
+            "text": "Das Essen ...",
+            "options": [
+              "gibt es zu festen Zeiten.",
+              "kann auch vegetarisch sein.",
+              "kostet 26 Euro."
+            ],
+            "answer": 1,
+            "audioStart": 455,
+            "teilPart": 1,
+            "textNum": 4
+          },
+          {
+            "id": "h9",
+            "num": 9,
+            "type": "tf",
+            "text": "Die Stadtbücherei informiert über neue Bücher.",
+            "answer": "falsch",
+            "audioStart": 568,
+            "teilPart": 1,
+            "textNum": 5
+          },
+          {
+            "id": "h10",
+            "num": 10,
+            "type": "mcq",
+            "text": "Zeitschriften kann man ...",
+            "options": [
+              "insgesamt vier Wochen ausleihen.",
+              "nicht länger als zwei Wochen ausleihen.",
+              "nicht ausleihen."
+            ],
+            "answer": 0,
+            "audioStart": 568,
+            "teilPart": 1,
+            "textNum": 5
+          },
+          {
+            "id": "h11",
+            "num": 11,
+            "type": "mcq",
+            "text": "Woher stammen die Zutaten für den Fertigkuchen?",
+            "options": [
+              "Aus Omas Küche.",
+              "Vom Bäcker.",
+              "Aus einer Fabrik."
+            ],
+            "answer": 2,
+            "audioStart": 684,
+            "teilPart": 2
+          },
+          {
+            "id": "h12",
+            "num": 12,
+            "type": "mcq",
+            "text": "Die Marke „Unser Norden“ ...",
+            "options": [
+              "verkauft nur Produkte aus Norddeutschland.",
+              "verkauft Orangensaft.",
+              "hat eigene Kaffeepflanzen."
+            ],
+            "answer": 1,
+            "audioStart": 684,
+            "teilPart": 2
+          },
+          {
+            "id": "h13",
+            "num": 13,
+            "type": "mcq",
+            "text": "Manche Firmen schreiben „Bio“ auf ihre Produkte, ...",
+            "options": [
+              "weil das Gesetz es erlaubt.",
+              "obwohl es keine Bioprodukte sind.",
+              "weil ihre Produkte sehr teuer sind."
+            ],
+            "answer": 1,
+            "audioStart": 684,
+            "teilPart": 2
+          },
+          {
+            "id": "h14",
+            "num": 14,
+            "type": "mcq",
+            "text": "Was ist der Preis-Trick?",
+            "options": [
+              "Die gleiche Packung mit weniger Inhalt.",
+              "Eine neue Verpackung für das alte Produkt.",
+              "Weniger Inhalt zu geringerem Preis."
+            ],
+            "answer": 0,
+            "audioStart": 684,
+            "teilPart": 2
+          },
+          {
+            "id": "h15",
+            "num": 15,
+            "type": "mcq",
+            "text": "Im Müsli ...",
+            "options": [
+              "ist überhaupt kein Zucker.",
+              "sind nur frische Früchte.",
+              "sind 25 Prozent Zucker."
+            ],
+            "answer": 2,
+            "audioStart": 684,
+            "teilPart": 2
+          },
+          {
+            "id": "h16",
+            "num": 16,
+            "type": "tf",
+            "text": "Leonie trägt gern modische Kleidung.",
+            "answer": "richtig",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h17",
+            "num": 17,
+            "type": "tf",
+            "text": "Das Kleid war nicht teuer.",
+            "answer": "richtig",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h18",
+            "num": 18,
+            "type": "tf",
+            "text": "Der Artikel, den das Mädchen gelesen hat, stand in der Zeitung.",
+            "answer": "falsch",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h19",
+            "num": 19,
+            "type": "tf",
+            "text": "Die Arbeiter in Asien, die die Kleidung nähen, verdienen sehr wenig.",
+            "answer": "richtig",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h20",
+            "num": 20,
+            "type": "tf",
+            "text": "Die Mädchen wollen Werbung für eine Markenfirma machen.",
+            "answer": "falsch",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h21",
+            "num": 21,
+            "type": "tf",
+            "text": "Jeder Deutsche gibt im Jahr 1.200 Euro für Kleidung aus.",
+            "answer": "falsch",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h22",
+            "num": 22,
+            "type": "tf",
+            "text": "Eine Freundin hätte gern Leonies neues Kleid.",
+            "answer": "falsch",
+            "audioStart": 999,
+            "teilPart": 3
+          },
+          {
+            "id": "h23",
+            "num": 23,
+            "type": "speaker",
+            "text": "Am Nachmittag lügt man öfter als am Vormittag.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 1,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h24",
+            "num": 24,
+            "type": "speaker",
+            "text": "Das Studium in Amerika war von großem Interesse.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 2,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h25",
+            "num": 25,
+            "type": "speaker",
+            "text": "Die Teilnehmer am Experiment waren Studenten.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 2,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h26",
+            "num": 26,
+            "type": "speaker",
+            "text": "Eine Gruppe wurde vormittags und eine nachmittags getestet.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 2,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h27",
+            "num": 27,
+            "type": "speaker",
+            "text": "Es ist schwer den ganzen Tag kein einziges Mal zu lügen.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 1,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h28",
+            "num": 28,
+            "type": "speaker",
+            "text": "Die Studenten waren von den Untersuchungsergebnissen überrascht.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 2,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h29",
+            "num": 29,
+            "type": "speaker",
+            "text": "Gegen Ende eines Schultages ist die Wahrscheinlichkeit größer, dass die Lehrer lockerer sind.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 0,
+            "audioStart": 1282,
+            "teilPart": 4
+          },
+          {
+            "id": "h30",
+            "num": 30,
+            "type": "speaker",
+            "text": "Korrekturen von Schülerarbeiten sollten am Vormittag gemacht werden.",
+            "options": [
+              "Moderatorin",
+              "Herr Faltenbacher",
+              "Luzia"
+            ],
+            "answer": 1,
+            "audioStart": 1282,
+            "teilPart": 4
+          }
+        ]
+      }
+    ],
+    "explanations": {
+      "1": {
+        "quote": "Und ich muss – wohl oder übel – mehr für die Schule tun.",
+        "whyCorrect": {
+          "de": "Falsch. Marit schreibt genau das Gegenteil: Sie muss „mehr für die Schule tun“.",
+          "fr": "Faux. Marit écrit exactement l'inverse : elle doit travailler davantage pour l'école.",
+          "ar": "خطأ. تكتب ماريت العكس تماماً: يجب عليها أن تبذل جهداً أكبر للدراسة."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ widerspricht ihrem Vorsatz, mehr für die Schule zu arbeiten.",
+          "fr": "« Vrai » contredit sa résolution de travailler plus pour l'école.",
+          "ar": "«صحيح» يتناقض مع عزمها على الدراسة أكثر."
+        }
+      },
+      "2": {
+        "quote": "Ich fahre nämlich in drei Wochen auf Klassenfahrt: Segeln.",
+        "whyCorrect": {
+          "de": "Richtig. Sie fährt in drei Wochen auf Klassenfahrt zum Segeln.",
+          "fr": "Vrai. Elle part bien faire de la voile en voyage scolaire dans trois semaines.",
+          "ar": "صحيح. ستسافر بعد ثلاثة أسابيع في رحلة مدرسية للإبحار."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ ist unzutreffend, da Zeitraum und Aktivität exakt übereinstimmen.",
+          "fr": "« Faux » ne correspond pas car le délai et l'activité sont exacts.",
+          "ar": "«خطأ» غير صحيح لأن المدة والنشاط مذكوران بدقة."
+        }
+      },
+      "3": {
+        "quote": "Sie will mir dabei helfen und ganz auf ausgewogene Ernährung wechseln.",
+        "whyCorrect": {
+          "de": "Richtig. Ihre Mutter will ihr helfen und die ganze Familie auf ausgewogene Ernährung umstellen.",
+          "fr": "Vrai. Sa mère veut l'aider et passer toute la famille à une alimentation équilibrée.",
+          "ar": "صحيح. والدتها تريد مساعدتها وتغيير تغذية العائلة كلها إلى غذاء متوازن."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht dem Satz, dass Mama ihr aktiv helfen möchte.",
+          "fr": "« Faux » contredit le fait que sa maman souhaite l'aider.",
+          "ar": "«خطأ» يتناقض مع رغبة والدتها الواضحة في مساعدتها."
+        }
+      },
+      "4": {
+        "quote": "Er heißt Ole und ist total nett.",
+        "whyCorrect": {
+          "de": "Richtig. Beim Tanztraining hat sie ihren potenziellen Tanzpartner Ole kennengelernt.",
+          "fr": "Vrai. Pendant son cours de danse, elle a rencontré Ole, un garçon très sympa.",
+          "ar": "صحيح. تعرفت أثناء تدريب الرقص على شاب لطيف اسمه أوله."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ stimmt nicht, da sie Ole beim Tanztraining kennengelernt hat.",
+          "fr": "« Faux » est inexact car elle a bien rencontré Ole au cours de danse.",
+          "ar": "«خطأ» غير صحيح لأنها تعرفت عليه فعلاً في تدريب الرقص."
+        }
+      },
+      "5": {
+        "quote": "Ansonsten hab ich noch an meiner Facharbeit gearbeitet, ich hab jetzt eine ganze Seite.",
+        "whyCorrect": {
+          "de": "Falsch. Sie hat erst eine Seite geschrieben (nicht fast fertig) und das Thema war weniger interessant als gedacht.",
+          "fr": "Faux. Elle n'a écrit qu'une seule page (pas presque fini) et le sujet était moins intéressant que prévu.",
+          "ar": "خطأ. لم تكتب سوى صفحة واحدة فقط، والموضوع لم يكن شيّقاً كما توقعت."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ ist doppelt falsch: weder fast fertig noch besonders interessant.",
+          "fr": "« Vrai » est doublement faux : ni presque fini ni très intéressant.",
+          "ar": "«صحيح» خاطئ من جهتين: لم تنهِ البحث ولم يكن الموضوع شيّقاً جداً."
+        }
+      },
+      "6": {
+        "quote": "Insgesamt war es ein guter Tag und es ist schön, mal wieder glücklich ins Bett gehen zu können.",
+        "whyCorrect": {
+          "de": "Richtig. Sie schreibt, es sei schön, mal wieder glücklich ins Bett gehen zu können.",
+          "fr": "Vrai. Elle se réjouit de pouvoir enfin retourner se coucher heureuse.",
+          "ar": "صحيح. تعبّر عن سعادتها بالذهاب إلى النوم سعيدة مجدداً بعد فترة طويلة."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht dem positiven Schluss des Blogeintrags.",
+          "fr": "« Faux » contredit la conclusion heureuse de son article.",
+          "ar": "«خطأ» يتناقض مع الخاتمة السعيدة لتدوينتها."
+        }
+      },
+      "7": {
+        "quote": "Er ist bekannt dafür, dass seine Werke nicht auf den ersten Blick als Kunst erkennbar sind.",
+        "whyCorrect": {
+          "de": "Richtig ist c. Der Artikel behandelt ungewöhnliche Kunstwerke, die sogar mit Müll verwechselt wurden.",
+          "fr": "La bonne réponse est c. L'article porte sur des œuvres inhabituelles confondues avec des déchets.",
+          "ar": "الإجابة c. يدور المقال حول أعمال فنية غير عادية التبست بالقمامة."
+        },
+        "whyIncorrect": {
+          "de": "a sagt das Gegenteil (man erkennt sie gerade NICHT sofort); b erfindet, dass die Putzfrau Künstlerin sei.",
+          "fr": "a dit le contraire (on ne les reconnaît justement pas tout de suite) ; b invente que la femme de ménage est artiste.",
+          "ar": "a يقول العكس تماماً، وb يختلق أن عاملة النظافة فنانة."
+        }
+      },
+      "8": {
+        "quote": "Beuys hatte in einem Raum in der Düsseldorfer Kunstakademie fünf Kilogramm Butter an die Wand geschmiert.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Beuys schmierte fünf Kilogramm Butter als Kunstwerk („Fettecke“) an die Wand.",
+          "fr": "La bonne réponse est b. Beuys a étalé 5 kg de beurre sur un mur pour créer son œuvre.",
+          "ar": "الإجابة b. صنع بويس عملاً فنياً من خمسة كيلوغرامات من الزبدة على الجدار."
+        },
+        "whyIncorrect": {
+          "de": "a (Butter essen) steht nicht im Text; c ist falsch, weil der Hausmeister das Werk ohne Absprache entfernte.",
+          "fr": "a n'est pas dit ; c est faux car le concierge a enlevé l'œuvre parce qu'elle sentait mauvais.",
+          "ar": "a غير مذكور، وc خطأ لأن البواب أزال العمل دون تعاون معه."
+        }
+      },
+      "9": {
+        "quote": "Die Arbeit wirkte provozierend und führte zu Diskussionen über die Frage, was als Kunst angesehen werden könne.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Das Werk führte zu Diskussionen darüber, was als Kunst angesehen werden kann.",
+          "fr": "La bonne réponse est a. L'événement a déclenché des débats sur ce qui peut être considéré comme de l'art.",
+          "ar": "الإجابة a. أثار العمل نقاشات حول ماهية الفن وما يمكن اعتباره فناً."
+        },
+        "whyIncorrect": {
+          "de": "b und c verdrehen Details aus dem Text (Hausmeister / Wort „Fettecke“).",
+          "fr": "b et c déforment des détails du texte (concierge / jeu de mots sur « Fettecke »).",
+          "ar": "b وc يحرّفان تفاصيل من النص."
+        }
+      },
+      "10": {
+        "quote": "So wie Sarah entscheiden sich jedes Jahr in Deutschland Hunderte von Schülern: Sie leben für einige Monate im Ausland und besuchen Schulen oder Internate in England, Frankreich oder Italien.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Der Text zeigt, wie Jugendliche ein Jahr (oder mehrere Monate) im Ausland leben und lernen können.",
+          "fr": "La bonne réponse est b. Le texte montre l'opportunité pour les jeunes de vivre une année à l'étranger.",
+          "ar": "الإجابة b. يتحدث النص عن فرصة الشباب في العيش والدراسة عاماً في الخارج."
+        },
+        "whyIncorrect": {
+          "de": "a verengt es nur auf Spanien (der Text nennt auch England, Frankreich, Italien); c widerspricht Sarahs positiver Erfahrung.",
+          "fr": "a limite à tort à l'Espagne ; c contredit le fait que la famille d'accueil facilite tout.",
+          "ar": "a يحصر الأمر في إسبانيا فقط، وc يناقض تجربة سارة الإيجابية مع العائلة المضيفة."
+        }
+      },
+      "11": {
+        "quote": "So wie Sarah entscheiden sich jedes Jahr in Deutschland Hunderte von Schülern: Sie leben für einige Monate im Ausland und besuchen Schulen oder Internate in England, Frankreich oder Italien.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Hunderte deutsche Schüler besuchen Schulen oder Internate im Ausland.",
+          "fr": "La bonne réponse est a. Des centaines d'élèves allemands fréquentent des écoles à l'étranger.",
+          "ar": "الإجابة a. يلتحق مئات الطلاب الألمان بمدارس أو داخليات في الخارج."
+        },
+        "whyIncorrect": {
+          "de": "b ist das Gegenteil (sie wollen die Sprache schnell lernen); c verwechselt „nach drei Monaten verständigen“ mit Aufenthaltsdauer.",
+          "fr": "b dit l'inverse ; c confond les 3 mois nécessaires pour communiquer avec la durée à Barcelone.",
+          "ar": "b عكس النص، وc يخلط بين مدة الثلاثة أشهر للتواصل ومدة الإقامة."
+        }
+      },
+      "12": {
+        "quote": "„Ich kann so ein Auslandsjahr nur weiterempfehlen“, sagt sie mit einem Lächeln im Gesicht.",
+        "whyCorrect": {
+          "de": "Richtig ist c. Sarah sagt mit einem Lächeln, sie könne ein Auslandsjahr nur weiterempfehlen (= es lohnt sich).",
+          "fr": "La bonne réponse est c. Sarah recommande vivement l'année à l'étranger, donc l'expérience en vaut la peine.",
+          "ar": "الإجابة c. تنصح سارة بشدة بسنة الخارج، أي أن التجربة تستحق العناء."
+        },
+        "whyIncorrect": {
+          "de": "a und b sind negative Aussagen, die Sarahs begeistertem Fazit widersprechen.",
+          "fr": "a et b expriment des réserves absentes de son bilan très positif.",
+          "ar": "a وb يعبران عن سلبيات تتناقض مع رأيها الإيجابي."
+        }
+      },
+      "13": {
+        "quote": "Jugendrad: 24 Zoll, selten gefahren, 5-Gang, Shimano,\ndunkelblau, 130,- €, Tel. 0897659435",
+        "whyCorrect": {
+          "de": "Richtig ist b. Das Jugendrad (24 Zoll, selten gefahren, 130 €) ist gebraucht und in sehr gutem Zustand — ideal für den 13-jährigen Jan.",
+          "fr": "La bonne réponse est b. Ce vélo ado d'occasion « peu utilisé » à 130 € convient parfaitement à Jan (13 ans).",
+          "ar": "الإجابة b. دراجة الشباب المستعملة قليلة الاستعمال مناسبة تماماً ليان البالغ 13 عاماً."
+        },
+        "whyIncorrect": {
+          "de": "c sucht ein Fahrrad (kauft statt verkauft), e ist ein teures neues Damen-Mountainbike.",
+          "fr": "c est une demande d'achat (Suche) et e est un VTT femme neuf très cher.",
+          "ar": "c إعلان طلب شراء وليس بيع، وe دراجة نسائية جديدة باهظة."
+        }
+      },
+      "14": {
+        "quote": "Donna FS 1.0: voll gefedertes Damen-Mountainbike\nMagura MT2 hydrl. Scheibenbremse\n30 Gang Kettenschaltung\nContinental X-King Bereifung\n1.599,-€\nRadwelt\n86153 Augsburg\nProviantbachstraße\nMo bis Sa 10-20 Uhr",
+        "whyCorrect": {
+          "de": "Richtig ist e. Das „Donna FS 1.0“ ist ein neues, voll gefedertes Damen-Mountainbike für Touren in den Bergen.",
+          "fr": "La bonne réponse est e. Le « Donna FS 1.0 » est un VTT femme neuf idéal pour la montagne.",
+          "ar": "الإجابة e. دراجة جبلية نسائية جديدة مثالية لرحلات الجبال."
+        },
+        "whyIncorrect": {
+          "de": "b ist ein gebrauchtes Jugendrad, j ist ein Fahrradverleih.",
+          "fr": "b est un vélo ado d'occasion, j est une location.",
+          "ar": "b دراجة مستعملة للشباب، وj لتأجير الدراجات."
+        }
+      },
+      "15": {
+        "quote": "Outdoor Triathlon: Beim Outdoor Triathlon sind die Disziplinen\nBogenschießen, Mountainbike Parcours und\nTragerlklettern möglich. Natürlich stehen an\njeder Station erfahrene Übungsleiter bereit,\num euch die richtige Technik zu zeigen, euch\nzu sichern und euch vielleicht auch den einen\noder anderen Tipp vom Profi zu geben.\nKlettergurt, Helm, Pfeil und Bogen oder\nMountainbikes werden kostenfrei\nbereitgestellt.\nTeilnehmen kann jeder\nab 8 Jahren. Te Sm\nSo 7. Juli, Königsplatz\nwww.muenchner-sportfestival.de",
+        "whyCorrect": {
+          "de": "Richtig ist h. Beim „Outdoor Triathlon“ kombiniert man Mountainbike mit Bogenschießen und Tragerlklettern.",
+          "fr": "La bonne réponse est h. L'Outdoor Triathlon associe le VTT à d'autres sports (tir à l'arc, escalade).",
+          "ar": "الإجابة h. يجمع الترياثلون بين ركوب الدراجات الجبلية والرماية والتسلق."
+        },
+        "whyIncorrect": {
+          "de": "f und j bieten nur Fahrradfahren ohne andere Sportarten.",
+          "fr": "f et j ne proposent que du vélo sans combinaison avec d'autres disciplines.",
+          "ar": "f وj يقدمان ركوب الدراجات فقط دون رياضات أخرى."
+        }
+      },
+      "16": {
+        "quote": "Taekwondo: Spielerisch werden die\nGrundtechniken und\nGrundhaltungen der traditionellen\nkoreanischen Kampfsportkunst\nerlernt. Kraft und Konzentration treffen\nauf Spaß und Action!\nOrt: Haidhausen, Einsteinstr. 90\nTermin: Dienstag 15-16 Uhr\nEvangelischer Jugendhilfeverbund\nMünchen",
+        "whyCorrect": {
+          "de": "Richtig ist 0. Die einzige Kampfsport-Anzeige (g: Taekwondo) findet dienstags (unter der Woche) statt, nicht am Wochenende!",
+          "fr": "La bonne réponse est 0. L'unique annonce d'art martial (g : Taekwondo) a lieu le mardi, donc pas le week-end !",
+          "ar": "الإجابة 0. الإعلان الوحيد لفنون القتال (g: تايكوندو) يُقام يوم الثلاثاء وليس في عطلة نهاية الأسبوع."
+        },
+        "whyIncorrect": {
+          "de": "g ist eine klassische Teil-3-Falle: Sportart passt, aber der Termin (Dienstag) widerspricht der Bedingung „Wochenende“.",
+          "fr": "g est le piège classique de Teil 3 : bon sport mais mauvais jour (mardi ≠ week-end).",
+          "ar": "g فخ كلاسيكي في الجزء 3: الرياضة مناسبة لكن الموعد (الثلاثاء) يخالف شرط عطلة نهاية الأسبوع."
+        }
+      },
+      "17": {
+        "quote": "München mit dem Fahrrad erkunden: 700 km gekennzeichnete Radwege laden ein,\nMünchen mit dem Fahrrad zu erkunden. U\nUnd wenn der Weg zu lang wird, darfst //\ndu dein Fahrrad mit einer entsprechenden Fahrkarte in\nden gekennzeichneten S- und U-Bahnen mitnehmen.\nMünchen, Stadtjugendamt\nInfos: Zentralländstraße 28, Tel. 089 23615050",
+        "whyCorrect": {
+          "de": "Richtig ist f. Die Anzeige stellt 700 km Radwege in München vor, ideal für längere Radtouren (mit S-/U-Bahn-Mitnahme).",
+          "fr": "La bonne réponse est f. Les 700 km de pistes cyclables balisées à Munich sont parfaits pour de longues balades entre amis.",
+          "ar": "الإجابة f. 700 كم من مسارات الدراجات في ميونخ مثالية لرحلات طويلة مع الأصدقاء."
+        },
+        "whyIncorrect": {
+          "de": "j richtet sich an Touristen, die Räder mieten wollen.",
+          "fr": "j concerne la location de vélos pour visiter la ville.",
+          "ar": "j مخصص لاستئجار الدراجات للسياح."
+        }
+      },
+      "18": {
+        "quote": "SPORT-MODE MARLEN: Wanderbekleidung - Trachtenbekleidung —\nGeschenkartikel - Spielwaren — Drogerie —\nTabak - Zeitungen\nOberbozen, Tel. 0471 345255\nmodemarlen@dnet.it",
+        "whyCorrect": {
+          "de": "Richtig ist a. „SPORT-MODE MARLEN“ verkauft ausdrücklich Wanderbekleidung.",
+          "fr": "La bonne réponse est a. « SPORT-MODE MARLEN » vend précisément des vêtements de randonnée (Wanderbekleidung).",
+          "ar": "الإجابة a. متجر سبورت موده مارلين يبيع ملابس المشي والرحلات."
+        },
+        "whyIncorrect": {
+          "de": "Keine andere Anzeige bietet Wanderkleidung an.",
+          "fr": "Aucune autre annonce ne vend de vêtements de randonnée.",
+          "ar": "لا يوجد أي إعلان آخر لملابس المشي."
+        }
+      },
+      "19": {
+        "quote": "Mike's Bike Rentals: Mehr sehen - Sightseeing genießen ohne Stress! 8\nMünchen auf einem bequemen Cruiser-Fahrrad i\ni Fahrradverleih am Hofbräuhaus i\n 5E + 2€ pro Stunde inklusive Touren-Karte\nUnser Service: Ein Top-Stadtplan mit Routenvorschlägen\n und Sightseeing-Highlights. “\ntäglich geöffnet von 10.00-20.00 Un, BLZ:\nTel. 07172 8520660",
+        "whyCorrect": {
+          "de": "Richtig ist j. „Mike's Bike Rentals“ vermietet Fahrräder in München inklusive Stadtplan mit Sightseeing-Routen.",
+          "fr": "La bonne réponse est j. « Mike's Bike Rentals » loue des vélos avec plan de ville et itinéraires touristiques.",
+          "ar": "الإجابة j. يوفر استئجار الدراجات مع خريطة سياحية لمعالم المدينة."
+        },
+        "whyIncorrect": {
+          "de": "f vermietet keine Fahrräder, sondern beschreibt nur Radwege.",
+          "fr": "f ne loue pas de vélos, il informe seulement sur les pistes cyclables.",
+          "ar": "f لا يؤجر الدراجات بل يعرّف بمساراتها فقط."
+        }
+      },
+      "20": {
+        "quote": "Delfine im Zoo sind wichtig für die Forschung.",
+        "whyCorrect": {
+          "de": "Ja. Friedrich hält Delfine im Zoo für wichtig, weil Studien dort Tierärzten helfen, gestrandete Delfine zu retten.",
+          "fr": "Oui (Ja). Friedrich est pour, car la recherche en zoo permet aux vétérinaires de sauver des dauphins échoués.",
+          "ar": "نعم (Ja). فريدريش مؤيد لأن الأبحاث في الحدائق تساعد الأطباء على إنقاذ الدلافين."
+        },
+        "whyIncorrect": {
+          "de": "„Nein“ übersieht sein klares Pro-Argument für die Forschung.",
+          "fr": "« Non » ignore son argument clairement favorable.",
+          "ar": "«لا» يتجاهل حجته الواضحة المؤيدة للبحث العلمي."
+        }
+      },
+      "21": {
+        "quote": ") Ich habe gesehen, wie wenig Platz in den Pools ist.",
+        "whyCorrect": {
+          "de": "Nein. Timothy kritisiert den Platzmangel und sagt, dass das Echosystem der Delfine im Becken nicht funktioniert und sie krank werden.",
+          "fr": "Non (Nein). Timothy dénonce le manque de place et les problèmes d'écholocalisation qui rendent les dauphins malades.",
+          "ar": "لا (Nein). تيموثي ينتقد ضيق المساحة وتأثيره الضار على نظام الصدى وصحة الدلافين."
+        },
+        "whyIncorrect": {
+          "de": "„Ja“ widerspricht seiner deutlichen Kritik an allen Delfinarien.",
+          "fr": "« Oui » contredit sa critique ferme de tous les delphinariums.",
+          "ar": "«نعم» يناقض انتقاده الشديد لأحواض الدلافين."
+        }
+      },
+      "22": {
+        "quote": ") Ich finde es sinnvoll, Delfine im Zoo zu halten.",
+        "whyCorrect": {
+          "de": "Ja. Kathi schreibt ausdrücklich „Ich finde es sinnvoll, Delfine im Zoo zu halten“, um auf den Meeresschutz aufmerksam zu machen.",
+          "fr": "Oui (Ja). Kathi déclare clairement trouver judicieux de garder des dauphins au zoo pour sensibiliser à la pollution des mers.",
+          "ar": "نعم (Ja). تقول كاتي صراحة إنها ترى ذلك مفيداً لتوعية الزوار بتلوث البحار."
+        },
+        "whyIncorrect": {
+          "de": "„Nein“ übersieht ihre direkte Zustimmung im ersten Satz.",
+          "fr": "« Non » contredit son approbation directe dès la première phrase.",
+          "ar": "«لا» يخالف موافقتها الصريحة في الجملة الأولى."
+        }
+      },
+      "23": {
+        "quote": "Ich werde immer traurig, wenn ich sehe oder lese, dass - in manchen Delfinarien die Tiere sogar Tricks vorführen müs- * sen, wie z.",
+        "whyCorrect": {
+          "de": "Nein. Antonia wird traurig über Tricks und Shows und sagt, das habe nichts mit dem natürlichen Leben zu tun.",
+          "fr": "Non (Nein). Antonia est attristée par les spectacles forcés qui n'ont rien à voir avec la vie naturelle.",
+          "ar": "لا (Nein). تحزن أنتونيا من العروض القسرية التي لا تمت لحياة الدلافين الطبيعية بصلة."
+        },
+        "whyIncorrect": {
+          "de": "„Ja“ passt nicht zu ihrer ablehnenden und traurigen Haltung.",
+          "fr": "« Oui » est incompatible avec son rejet attristé.",
+          "ar": "«نعم» لا يتفق مع موقفها الحزين والرافض."
+        }
+      },
+      "24": {
+        "quote": "Unseren Tieren geht es gut und sie haben genauso viel Spaß wie unsere Besucher.",
+        "whyCorrect": {
+          "de": "Ja. Als Tierpflegerin betont Eva, dass die Delfine entspannt sind, es ihnen gut geht und sie viel Spaß haben.",
+          "fr": "Oui (Ja). Soigneuse au zoo, Eva assure que les dauphins sont détendus, suivis médicalement et heureux.",
+          "ar": "نعم (Ja). تؤكد إيفا كمربية حيوانات أن الدلافين مسترخية وبخير وتستمتع بحياتها."
+        },
+        "whyIncorrect": {
+          "de": "„Nein“ widerspricht ihrer positiven Einschätzung aus der Praxis.",
+          "fr": "« Non » contredit son témoignage entièrement positif.",
+          "ar": "«لا» يتناقض مع شهادتها الإيجابية."
+        }
+      },
+      "25": {
+        "quote": "In einem Betonbecken ist das nicht möglich.",
+        "whyCorrect": {
+          "de": "Nein. Ben kritisiert den engen Raum, Langeweile und dass schwächere Delfine im Betonbecken nicht fliehen können.",
+          "fr": "Non (Nein). Ben critique l'ennui dans un espace étroit et l'impossibilité de fuir en cas de conflit.",
+          "ar": "لا (Nein). ينتقد بن ضيق الحوض الإسمنتي والملل واستحالة هروب الدولفين الأضعف."
+        },
+        "whyIncorrect": {
+          "de": "„Ja“ übersieht seine klaren Gegenargumente.",
+          "fr": "« Oui » ignore ses arguments clairement opposés.",
+          "ar": "«نعم» يتجاهل حججه الرافضة بوضوح."
+        }
+      },
+      "26": {
+        "quote": "Ist alles andere als natürlich.",
+        "whyCorrect": {
+          "de": "Nein. Tizia kritisiert, dass der Alltag im Zoo unnatürlich sei, weil die Delfine ihr Futter nicht selbst jagen.",
+          "fr": "Non (Nein). Tizia juge la vie en zoo « tout sauf naturelle » car les dauphins ne chassent plus eux-mêmes.",
+          "ar": "لا (Nein). ترى تيتسيا أن الحياة في الحديقة غير طبيعية إطلاقاً لأنها لا تصطاد طعامها بنفسها."
+        },
+        "whyIncorrect": {
+          "de": "„Ja“ widerspricht ihrer kritischen Schlussfolgerung („alles andere als natürlich“).",
+          "fr": "« Oui » contredit sa conclusion très critique.",
+          "ar": "«نعم» يخالف استنتاجها الناقد."
+        }
+      },
+      "27": {
+        "quote": "Wer Sachen beschädigt, muss für den Schaden bezahlen. Bei mutwilliger Zerstörung ist mit Strafmaßnahmen zu rechnen.",
+        "whyCorrect": {
+          "de": "Richtig ist c. „Wer Sachen beschädigt, muss für den Schaden bezahlen“ (= ist finanziell verantwortlich).",
+          "fr": "La bonne réponse est c. « Quiconque endommage du matériel doit payer pour le dommage » = financièrement responsable.",
+          "ar": "الإجابة c. من يُتلف شيئاً يجب عليه دفع ثمن الضرر أي أنه مسؤول مالياً."
+        },
+        "whyIncorrect": {
+          "de": "a bezieht sich auf Regenpausen; b sagt das genaue Gegenteil.",
+          "fr": "a concerne la pause pluie ; b dit l'exact opposé.",
+          "ar": "a يتعلق باستراحة المطر، وb يقول العكس تماماً."
+        }
+      },
+      "28": {
+        "quote": "Die Pausen können auf den Schulhöfen, im und vor dem BOHA-Café, in der Bücherei und in der Aula verbracht werden.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Die Pausen dürfen auf den Schulhöfen, im und vor dem BOHA-Café, in der Bücherei und in der Aula verbracht werden.",
+          "fr": "La bonne réponse est a. Les élèves peuvent passer la pause dans et devant le BOHA-Café (entre autres).",
+          "ar": "الإجابة a. يُسمح للطلاب بقضاء الاستراحة في المقهى أيضاً."
+        },
+        "whyIncorrect": {
+          "de": "b schränkt fälschlich auf „nur Schulhof“ ein; c (Hausaufgabenpflicht in der Bücherei) steht nicht im Text.",
+          "fr": "b dit à tort « seulement dans la cour » ; c invente une obligation de devoirs.",
+          "ar": "b يحصر الأمر خطأً في الساحة فقط، وc يختلق واجباً منزلياً غير مذكور."
+        }
+      },
+      "29": {
+        "quote": "Wir alle möchten einander an unserer Schule mit Respekt, Offenheit und Toleranz begegnen und jeden Menschen ungeachtet seiner Herkunft und Religion willkommen heißen. Es ist notwendig, dass wir einander achten.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Die Schule heißt jeden Menschen ungeachtet seiner Herkunft und Religion willkommen.",
+          "fr": "La bonne réponse est a. L'école accueille chaque personne sans distinction d'origine ou de religion.",
+          "ar": "الإجابة a. ترحب المدرسة بكل إنسان بغض النظر عن أصله أو دينه."
+        },
+        "whyIncorrect": {
+          "de": "b und c schränken den Zugang fälschlich auf bestimmte Gruppen ein.",
+          "fr": "b et c inventent des restrictions contraires au principe de tolérance.",
+          "ar": "b وc يفرضان قيوداً تتناقض مع مبدأ التسامح والانفتاح في النص."
+        }
+      },
+      "30": {
+        "quote": "Die Klassenräume sind in der Pause zugeschlossen und können erst am Ende der Pause von dem Aufsicht führenden Lehrer wieder geöffnet werden.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Die Klassenräume sind in der Pause zugeschlossen und werden erst am Ende von der Lehrkraft wieder geöffnet.",
+          "fr": "La bonne réponse est b. Les salles sont verrouillées pendant la pause et rouvertes par l'enseignant à la fin.",
+          "ar": "الإجابة b. تُقفل القاعات أثناء الاستراحة ويعيد المعلم فتحها عند نهايتها."
+        },
+        "whyIncorrect": {
+          "de": "c ist das Gegenteil (zugeschlossen ≠ offen); a wird nicht als Pausenpflicht für Klassenräume genannt.",
+          "fr": "c dit le contraire (verrouillées ≠ ouvertes) ; a ne correspond pas à la règle des pauses.",
+          "ar": "c عكس النص تماماً، وa غير مذكور كشرط للاستراحة."
+        }
+      },
+      "h1": {
+        "quote": "Der Kapitän hat sich daher aus Sicherheitsgründen entschlossen, auf dem Flughafen von Frankfurt zu landen.",
+        "whyCorrect": {
+          "de": "Richtig. Statt in Köln-Bonn landet das Flugzeug aus Sicherheitsgründen in Frankfurt.",
+          "fr": "Vrai. Au lieu de Cologne-Bonn, le commandant décide d'atterrir à Francfort.",
+          "ar": "صحيح. بدلاً من كولونيا-بون تقرر الهبوط في مطار فرانكفورت."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht der klaren Umleitung nach Frankfurt.",
+          "fr": "« Faux » contredit le déroutement annoncé vers Francfort.",
+          "ar": "«خطأ» يناقض تغيير مسار الهبوط إلى فرانكفورت."
+        }
+      },
+      "h2": {
+        "quote": "Aufgrund von schlechtem Wetter im Umkreis unseres Landegebiets ist eine Landung auf dem Flughafen von Köln-Bonn vorerst leider nicht möglich.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Wegen schlechten Wetters im Umkreis des Landegebiets ist eine Landung in Köln-Bonn nicht möglich.",
+          "fr": "La bonne réponse est b. Le mauvais temps empêche d'atterrir à l'aéroport de Cologne-Bonn.",
+          "ar": "الإجابة b. الطقس السيء يمنع الهبوط في مطار كولونيا-بون."
+        },
+        "whyIncorrect": {
+          "de": "In Frankfurt (a) kann man gerade deshalb landen; von mehreren Flughäfen (c) ist nicht die Rede.",
+          "fr": "Francfort (a) est justement l'aéroport de secours ; c n'est pas mentionné.",
+          "ar": "فرانكفورت (a) هو المطار البديل الآمن، وc غير مذكور."
+        }
+      },
+      "h3": {
+        "quote": "Mein Musiklehrer Herr Zünddorf ist krank und deshalb fällt meine Klavierstunde heute aus.",
+        "whyCorrect": {
+          "de": "Falsch. Neles Musiklehrer ist krank, deshalb fällt ihre Klavierstunde heute aus (und nur Nele hatte Unterricht).",
+          "fr": "Faux. Le professeur de musique de Nele est malade, donc son cours de piano est annulé aujourd'hui.",
+          "ar": "خطأ. أستاذ الموسيقى مريض ولذلك أُلغي درس البيانو اليوم."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ übersieht „fällt heute aus“.",
+          "fr": "« Vrai » ignore l'annulation du cours (« fällt aus »).",
+          "ar": "«صحيح» يتجاهل إلغاء الدرس."
+        }
+      },
+      "h4": {
+        "quote": "Dann können wir zusammen ins Einkaufszentrum gehen.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Nele möchte mit Lisa ins Einkaufszentrum gehen, um zwei Kleider anzuschauen (= einkaufen).",
+          "fr": "La bonne réponse est a. Nele veut aller au centre commercial avec Lisa pour choisir une robe.",
+          "ar": "الإجابة a. تريد نيله الذهاب إلى مركز التسوق مع ليزا لاختيار فستان."
+        },
+        "whyIncorrect": {
+          "de": "Die Party (b) ist erst am Samstag und die Klavierstunde (c) fällt aus.",
+          "fr": "La fête (b) n'est que samedi et le cours de piano (c) est annulé.",
+          "ar": "الحفلة (b) يوم السبت فقط ودرس البيانو (c) ملغى."
+        }
+      },
+      "h5": {
+        "quote": "März müssen die Fahrpläne der Tramlinien 2, 4 und 8 in der Seefeldstraße zwischen Opernhaus und Bahnhof Tiefenbrunnen wegen des Fasnachtsumzugs geändert werden.",
+        "whyCorrect": {
+          "de": "Richtig. Vom 7. bis 9. März werden die Fahrpläne der Tramlinien 2, 4 und 8 wegen des Fasnachtsumzugs geändert.",
+          "fr": "Vrai. Les horaires des trams 2, 4 et 8 sont modifiés à cause du cortège de carnaval.",
+          "ar": "صحيح. تتغير مواعيد خطوط الترام 2 و4 و8 بسبب موكب الكرنفال."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht der Verkehrsinfo direkt.",
+          "fr": "« Faux » contredit directement l'annonce trafic.",
+          "ar": "«خطأ» يناقض نشرة المرور مباشرة."
+        }
+      },
+      "h6": {
+        "quote": "Linie 8 fährt zwischen Hardplatz und Klusplatz.",
+        "whyCorrect": {
+          "de": "Richtig ist a. In der Durchsage heißt es: „Linie 8 fährt zwischen Hardplatz und Klusplatz.“",
+          "fr": "La bonne réponse est a. L'annonce précise exactement : « La ligne 8 circule entre Hardplatz et Klusplatz. »",
+          "ar": "الإجابة a. يذكر الإعلان صراحة أن الخط 8 يعمل بين هاردبلاتس وكلوسبلاتس."
+        },
+        "whyIncorrect": {
+          "de": "Linie 2 (c) fährt Farbhof–Stadelhofen, Linie 4 (b) Altstetten Nord–Bellevue.",
+          "fr": "Les lignes 2 et 4 desservent d'autres trajets.",
+          "ar": "الخطان 2 و4 يعملان على مسارات أخرى."
+        }
+      },
+      "h7": {
+        "quote": "Martin am Tennengebirge bietet Outdoor-Sportarten und noch vieles mehr.",
+        "whyCorrect": {
+          "de": "Falsch. Das Jugendcamp bietet Outdoor-Sport, Abenteuer und Grillpartys — von Lernen/Unterricht ist keine Rede.",
+          "fr": "Faux. Le camp propose uniquement du sport outdoor et de l'aventure, pas de cours ni d'études.",
+          "ar": "خطأ. يقدم المخيم رياضات ومغامرات فقط دون أي ذكر للدراسة أو التعلم."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ ist eine Falle: Sport stimmt, aber „lernen“ wird nicht angeboten.",
+          "fr": "« Vrai » est un piège : sport oui, mais pas « étudier ».",
+          "ar": "«صحيح» فخ لأن الرياضة موجودة لكن التعلم غير مذكور."
+        }
+      },
+      "h8": {
+        "quote": "Wer will, kann auch vegetarisch essen.",
+        "whyCorrect": {
+          "de": "Richtig ist b. In der Werbung heißt es: „Wer will, kann auch vegetarisch essen.“",
+          "fr": "La bonne réponse est b. L'annonce dit explicitement qu'on peut aussi manger végétarien.",
+          "ar": "الإجابة b. يذكر الإعلان إمكانية اختيار طعام نباتي أيضاً."
+        },
+        "whyIncorrect": {
+          "de": "a ist falsch (flexible Essenszeiten, nicht feste); c verwechselt den Übernachtungspreis (ab 26 €/Nacht) mit dem Essen.",
+          "fr": "a est faux (horaires flexibles) ; c confond 26 € (prix par nuit) avec le prix des repas.",
+          "ar": "a خطأ لأن الأوقات مرنة، وc يخلط بين سعر المبيت وسعر الطعام."
+        }
+      },
+      "h9": {
+        "quote": "Für die Stadtbücherei gelten folgende Leihfristen: DVDs können 2 Wochen ausgeliehen werden, es gibt keine Verlängerung.",
+        "whyCorrect": {
+          "de": "Falsch. Die automatische Auskunft informiert über Leihfristen und Verlängerungen, nicht über neue Bücher.",
+          "fr": "Faux. Le répondeur informe sur les durées d'emprunt (Leihfristen), pas sur les nouveaux livres.",
+          "ar": "خطأ. تقدم الخدمة الآلية معلومات حول مدد الاستعارة والتمديد وليس حول الكتب الجديدة."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ verwechselt „Bestseller-Bücher“ (Leihfrist) mit Neuerscheinungen.",
+          "fr": "« Vrai » confond la mention des best-sellers avec une annonce de nouveautés.",
+          "ar": "«صحيح» يخلط بين مدة استعارة الكتب الأكثر مبيعاً والإعلان عن كتب جديدة."
+        }
+      },
+      "h10": {
+        "quote": "CDs und Zeitschriften 2 Wochen, eine Verlängerung von 2 Wochen ist möglich.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Zeitschriften kann man 2 Wochen ausleihen plus eine Verlängerung von 2 Wochen = insgesamt 4 Wochen!",
+          "fr": "La bonne réponse est a. 2 semaines d'emprunt + 1 prolongation de 2 semaines = 4 semaines au total !",
+          "ar": "الإجابة a. أسبوعان للاستعارة + تمديد لأسبوعين = أربعة أسابيع إجمالاً!"
+        },
+        "whyIncorrect": {
+          "de": "b übersieht die mögliche Verlängerung; c ist offensichtlich falsch.",
+          "fr": "b oublie la prolongation de 2 semaines ; c est faux.",
+          "ar": "b يتجاهل إمكانية التمديد، وc خاطئ."
+        }
+      },
+      "h11": {
+        "quote": "In Wirklichkeit stammen die meisten dieser Produkte aber aus der Fabrik.",
+        "whyCorrect": {
+          "de": "Richtig ist c. Trotz „Omas Backstube“ stammen die meisten Fertigkuchen aus der Fabrik mit künstlichen Mitteln.",
+          "fr": "La bonne réponse est c. Malgré l'emballage « recette de grand-mère », ils proviennent en réalité d'une usine.",
+          "ar": "الإجابة c. رغم عبارة «مخبز الجدة» فإن معظمها يأتي من المصنع بمواد كيميائية."
+        },
+        "whyIncorrect": {
+          "de": "a („Omas Küche“) ist genau der Werbetrick, vor dem gewarnt wird; b wird nicht genannt.",
+          "fr": "a est précisément le piège marketing dénoncé ; b n'est pas mentionné.",
+          "ar": "a هو بالضبط الخدعة الإعلانية التي يحذر منها المتحدث، وb غير مذكور."
+        }
+      },
+      "h12": {
+        "quote": "Produkte wie Orangensaft und Kaffee der Marke „Unser Norden“ zum Beispiel können gar nicht aus Norddeutschland kommen, denn jeder weiß doch, dass an der Nordsee keine Orangen und Kaffeebohnen wachsen.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Als Beispiel für „Unser Norden“ werden ausdrücklich Orangensaft und Kaffee genannt.",
+          "fr": "La bonne réponse est b. L'orateur cite le jus d'orange et le café vendus sous la marque « Unser Norden ».",
+          "ar": "الإجابة b. يُذكر عصير البرتقال والقهوة كمثال لمنتجات هذه العلامة التجارية."
+        },
+        "whyIncorrect": {
+          "de": "a und c sind falsch, da Orangen und Kaffeebohnen gar nicht an der Nordsee wachsen.",
+          "fr": "a et c sont faux car ni les oranges ni le café ne poussent au nord de l'Allemagne.",
+          "ar": "a وc خاطئان لأن البرتقال والقهوة لا ينموان في شمال ألمانيا."
+        }
+      },
+      "h13": {
+        "quote": "Manche Firmen machen sich deshalb eigene Biozeichen und drucken sie auf ihre normalen Produkte.",
+        "whyCorrect": {
+          "de": "Richtig ist b. Manche Firmen drucken eigene Biozeichen („naturnah“) auf normale Produkte, obwohl es keine Bioprodukte sind.",
+          "fr": "La bonne réponse est b. Certaines firmes inventent des logos « bio » pour des produits ordinaires non biologiques.",
+          "ar": "الإجابة b. تصمم بعض الشركات شعارات عضوية خاصة وتضعها على منتجات عادية."
+        },
+        "whyIncorrect": {
+          "de": "a widerspricht dem EU-Gesetz; c verdreht den Grund (echte Bioprodukte sind teurer herzustellen).",
+          "fr": "a contredit la loi européenne ; c inverse la cause.",
+          "ar": "a يخالف القانون الأوروبي، وc يعكس السبب."
+        }
+      },
+      "h14": {
+        "quote": "Deswegen wenden Firmen den Preis-Trick an: Sie machen es nicht teurer, sondern legen einfach weniger Ware in eine gleich große Packung.",
+        "whyCorrect": {
+          "de": "Richtig ist a. Beim Preis-Trick bleibt die Packung gleich groß und kostet genauso viel, enthält aber weniger Ware (87 g statt 100 g).",
+          "fr": "La bonne réponse est a. Même emballage et même prix, mais moins de contenu (87 g au lieu de 100 g).",
+          "ar": "الإجابة a. نفس حجم العبوة ونفس السعر لكن بكمية أقل (87 غ بدل 100 غ)."
+        },
+        "whyIncorrect": {
+          "de": "b (neue Verpackung) und c (geringerer Preis) widersprechen der Erklärung.",
+          "fr": "b (nouvel emballage) et c (prix inférieur) sont faux.",
+          "ar": "b (عبوة جديدة) وc (سعر أقل) يتناقضان مع الشرح."
+        }
+      },
+      "h15": {
+        "quote": "Trotzdem besteht es zu einem Viertel aus Zucker.",
+        "whyCorrect": {
+          "de": "Richtig ist c. Ein Viertel (1/4) entspricht genau 25 Prozent Zucker — trotz „ohne Zuckerzusatz“.",
+          "fr": "La bonne réponse est c. « Ein Viertel » (un quart) = 25 % de sucre !",
+          "ar": "الإجابة c. كلمة «ربع» (ein Viertel) تعادل تماماً 25 بالمئة من السكر."
+        },
+        "whyIncorrect": {
+          "de": "a fällt auf die Werbeaussage „ohne Zuckerzusatz“ herein; b nennt frische Früchte statt Trockenfrüchte/Fruchtsaft.",
+          "fr": "a tombe dans le piège « sans sucre ajouté » ; b parle à tort de fruits frais uniquement.",
+          "ar": "a يقع في فخ «بدون سكر مضاف»، وb يذكر فواكه طازجة فقط."
+        }
+      },
+      "h16": {
+        "quote": "Ich weiß ja, wie wichtig es für dich ist, immer mit der Mode zu gehen.",
+        "whyCorrect": {
+          "de": "Richtig. Nina sagt zu Leonie, sie wisse, wie wichtig es für sie ist, immer mit der Mode zu gehen.",
+          "fr": "Vrai. Nina rappelle à Leonie combien il est important pour elle de toujours suivre la mode.",
+          "ar": "صحيح. تقول نينا إنها تعرف مدى أهمية مواكبة الموضة بالنسبة لليوني."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht Ninas Aussage und Leonies häufigen Einkäufen.",
+          "fr": "« Faux » contredit ce que dit Nina et le fait qu'elle achète souvent de nouveaux habits.",
+          "ar": "«خطأ» يناقض حديث نينا وشراء ليوني المستمر للملابس."
+        }
+      },
+      "h17": {
+        "quote": "Für mich ist es nur wichtig, dass das Kleid bloß 15 Euro gekostet hat.",
+        "whyCorrect": {
+          "de": "Richtig. Das Kleid hat nur („bloß“) 15 Euro gekostet, war also nicht teuer.",
+          "fr": "Vrai. La robe n'a coûté que 15 euros, elle n'était donc pas chère.",
+          "ar": "صحيح. لم يكلف الفستان سوى 15 يورو فقط، أي لم يكن غالياً."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht dem niedrigen Preis von 15 Euro.",
+          "fr": "« Faux » contredit le prix très bas de 15 euros.",
+          "ar": "«خطأ» يتناقض مع السعر المنخفض."
+        }
+      },
+      "h18": {
+        "quote": "Gestern habe ich im Internet einen interessanten Artikel gelesen über die Arbeitsbedingungen der Menschen, die diese Billigkleidung produzieren.",
+        "whyCorrect": {
+          "de": "Falsch. Nina hat den Artikel im Internet gelesen, nicht in der Zeitung.",
+          "fr": "Faux. Nina a lu l'article sur Internet, pas dans un journal papier.",
+          "ar": "خطأ. قرأت نينا المقال على الإنترنت وليس في الصحيفة."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ übersieht das Medium „im Internet“.",
+          "fr": "« Vrai » confond Internet et journal.",
+          "ar": "«صحيح» يخلط بين الإنترنت والصحيفة."
+        }
+      },
+      "h19": {
+        "quote": "Und sie verdienen dabei gerade mal 13 Cent pro T-Shirt.",
+        "whyCorrect": {
+          "de": "Richtig. Die Arbeiter in Asien arbeiten über 16 Stunden am Tag und verdienen gerade mal 13 Cent pro T-Shirt.",
+          "fr": "Vrai. Les ouvriers travaillent plus de 16 heures par jour pour seulement 13 centimes par T-shirt.",
+          "ar": "صحيح. يتقاضى العمال في آسيا 13 سنتاً فقط عن كل قميص رغم عملهم الشاق."
+        },
+        "whyIncorrect": {
+          "de": "„Falsch“ widerspricht den genannten 13 Cent pro T-Shirt.",
+          "fr": "« Faux » contredit le salaire dérisoire de 13 centimes.",
+          "ar": "«خطأ» يتناقض مع الأجر الزهيد المذكور."
+        }
+      },
+      "h20": {
+        "quote": "L: Aber Nina, ich trage doch keine Markenkleidung.",
+        "whyCorrect": {
+          "de": "Falsch. Sie kritisieren die Werbung der Markenhersteller und wollen sicher keine Werbung für sie machen.",
+          "fr": "Faux. Elles critiquent au contraire la publicité des grandes marques.",
+          "ar": "خطأ. هما تنتقدان إعلانات الشركات الكبرى ولا تريدان الترويج لها."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ verdreht Ninas Kritik an Werbung und Marken.",
+          "fr": "« Vrai » inverse complètement leur critique de la publicité.",
+          "ar": "«صحيح» يعكس انتقادهما للإعلانات تماماً."
+        }
+      },
+      "h21": {
+        "quote": "N: Wusstest du übrigens, dass jede Familie in Deutschland durchschnittlich 1.200 Euro im Jahr für Kleidung und Schuhe ausgibt?",
+        "whyCorrect": {
+          "de": "Falsch. Klassische Falle! Jede FAMILIE (nicht jeder einzelne Deutsche) gibt durchschnittlich 1.200 Euro im Jahr aus.",
+          "fr": "Faux. Piège classique ! C'est chaque FAMILLE en Allemagne, pas chaque individu allemand !",
+          "ar": "خطأ. فخ كلاسيكي: كل عائلة في ألمانيا تنفق 1200 يورو، وليس كل فرد ألماني!"
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ verwechselt „jede Familie“ mit „jeder Deutsche“.",
+          "fr": "« Vrai » confond « chaque famille » et « chaque Allemand ».",
+          "ar": "«صحيح» يخلط بين «كل عائلة» و«كل ألماني»."
+        }
+      },
+      "h22": {
+        "quote": "Wenn mir etwas nicht mehr gefällt, kann ich es einer Freundin geben, die das gern hätte.",
+        "whyCorrect": {
+          "de": "Falsch. Leonie schlägt allgemein vor, alte Sachen, die ihr nicht mehr gefallen, zu tauschen — ihr neues Kleid will sie selbst anziehen.",
+          "fr": "Faux. Leonie propose l'idée générale d'échanger des vêtements qu'on ne porte plus ; sa nouvelle robe, elle la garde pour la fête !",
+          "ar": "خطأ. تقترح ليوني فكرة عامة لتبادل الملابس التي لم تعد تعجبها، أما فستانها الجديد فتريد ارتداءه بنفسها."
+        },
+        "whyIncorrect": {
+          "de": "„Richtig“ verwechselt das allgemeine Beispiel mit ihrem neuen Kleid.",
+          "fr": "« Vrai » confond l'exemple général d'échange avec sa nouvelle robe.",
+          "ar": "«صحيح» يخلط بين المثال العام وفستانها الجديد."
+        }
+      },
+      "h23": {
+        "quote": "Genauer gesagt, unehrliches Verhalten nimmt im Laufe des Tages mit jeder Stunde zu.",
+        "whyCorrect": {
+          "de": "Richtig ist b (Herr Faltenbacher). Er erklärt, dass unehrliches Verhalten im Laufe des Tages zunimmt und man morgens eher ehrlich ist.",
+          "fr": "La bonne réponse est b (M. Faltenbacher). Il explique que la malhonnêteté augmente au fil de la journée.",
+          "ar": "الإجابة b (السيد فالتنباخر). يوضح أن السلوك غير الصادق يزداد خلال اليوم."
+        },
+        "whyIncorrect": {
+          "de": "a fragt danach, c beschreibt später erst das konkrete Studenten-Experiment.",
+          "fr": "a pose la question ; c décrit ensuite l'expérience en Utah.",
+          "ar": "a تطرح السؤال، وc تصف لاحقاً التجربة الطلابية."
+        }
+      },
+      "h24": {
+        "quote": "Das war eine interessante und lehrreiche Zeit für mich.",
+        "whyCorrect": {
+          "de": "Richtig ist c (Luzia). Sie war 4 Semester an der Uni in Utah und beschreibt diese Zeit als interessant, lehrreich und spannend.",
+          "fr": "La bonne réponse est c (Luzia). Elle a étudié 4 semestres dans l'Utah et a trouvé cette période passionnante.",
+          "ar": "الإجابة c (لوتسيا). درست 4 فصول في أمريكا وتصفها بأنها كانت شيقة ومفيدة جداً."
+        },
+        "whyIncorrect": {
+          "de": "a erwähnt nur kurz ihren Aufenthalt; b war nicht in den USA.",
+          "fr": "a introduit le sujet, mais c'est Luzia qui qualifie ses études de passionnantes.",
+          "ar": "a تذكر الأمر تمهيداً، ولوتسيا هي التي تصف دراستها بأنها شيقة."
+        }
+      },
+      "h25": {
+        "quote": "Das Experiment wurde mit Studenten durchgeführt.",
+        "whyCorrect": {
+          "de": "Richtig ist c (Luzia). Sie berichtet direkt: „Das Experiment wurde mit Studenten durchgeführt.“",
+          "fr": "La bonne réponse est c (Luzia). Elle précise explicitement que l'expérience a été menée avec des étudiants.",
+          "ar": "الإجابة c (لوتسيا). تذكر صراحة أن التجربة أُجريت على الطلاب."
+        },
+        "whyIncorrect": {
+          "de": "a und b machen diese Angabe zum Versuchsaufbau nicht.",
+          "fr": "Ni a ni b ne décrivent les participants de l'expérience.",
+          "ar": "لم يذكر a ولا b هذه المعلومة."
+        }
+      },
+      "h26": {
+        "quote": "Eine Gruppe wurde morgens zwischen acht und zwölf Uhr getestet und die andere Gruppe am Nachmittag zwischen drei und sechs.",
+        "whyCorrect": {
+          "de": "Richtig ist c (Luzia). Sie erklärt die Einteilung in Vormittagsgruppe (8–12 Uhr) und Nachmittagsgruppe (15–18 Uhr).",
+          "fr": "La bonne réponse est c (Luzia). Elle détaille les deux groupes (matin 8h–12h et après-midi 15h–18h).",
+          "ar": "الإجابة c (لوتسيا). تشرح تقسيم المشاركين إلى مجموعة صباحية وأخرى بعد الظهر."
+        },
+        "whyIncorrect": {
+          "de": "a und b beschreiben den Ablauf des Experiments nicht.",
+          "fr": "a et b ne décrivent pas le protocole du test.",
+          "ar": "a وb لا يصفان خطوات التجربة."
+        }
+      },
+      "h27": {
+        "quote": "Es hat sich herausgestellt, dass der Mensch Probleme damit hat, den ganzen Tag über immer nur ehrlich zu sein und nicht zu lügen oder zu schummeln.",
+        "whyCorrect": {
+          "de": "Richtig ist b (Herr Faltenbacher). Er erklärt den „Morning Morality Effect“: Menschen haben Probleme, den ganzen Tag über nur ehrlich zu sein.",
+          "fr": "La bonne réponse est b (M. Faltenbacher). Il explique que l'être humain a du mal à rester honnête toute la journée.",
+          "ar": "الإجابة b (السيد فالتنباخر). يوضح أن الإنسان يواجه صعوبة في أن يبقى صادقاً طوال اليوم بلا أي كذب."
+        },
+        "whyIncorrect": {
+          "de": "a und c nennen diese psychologische Erklärung nicht.",
+          "fr": "a et c ne donnent pas cette explication scientifique.",
+          "ar": "a وc لا يقدمان هذا التفسير العلمي."
+        }
+      },
+      "h28": {
+        "quote": "L: Ich möchte noch hinzufügen, dass die Überraschung über die Ergebnisse der Untersuchung bei den Studenten groß war.",
+        "whyCorrect": {
+          "de": "Richtig ist c (Luzia). Sie fügt hinzu, dass die Überraschung bei den Studenten groß war und sie so etwas nicht erwartet hatten.",
+          "fr": "La bonne réponse est c (Luzia). Elle ajoute que les étudiants ont été très surpris par les résultats.",
+          "ar": "الإجابة c (لوتسيا). تضيف أن دهشة الطلاب بالنتائج كانت كبيرة ولم يتوقعوا ذلك."
+        },
+        "whyIncorrect": {
+          "de": "a und b sprechen nicht über die Reaktion der getesteten Studenten.",
+          "fr": "a et b ne parlent pas de la réaction des étudiants.",
+          "ar": "a وb لا يتحدثان عن ردة فعل الطلاب."
+        }
+      },
+      "h29": {
+        "quote": "Es wurde beobachtet, dass Lehrer und Professoren in den letzten Unterrichtsstunden öfter mal Fehler übersehen, nicht so streng sind oder nicht bemerken, dass manche Schüler bzw.",
+        "whyCorrect": {
+          "de": "Richtig ist a (Moderatorin). Sie berichtet von einer Studie, wonach Lehrer in den letzten Stunden nicht so streng sind und Abschreiben eher übersehen.",
+          "fr": "La bonne réponse est a (Animatrice). Elle cite une étude montrant que les professeurs sont moins stricts en fin de journée.",
+          "ar": "الإجابة a (المذيعة). تذكر دراسة تبين أن المعلمين أقل صرامة في الحصص الأخيرة."
+        },
+        "whyIncorrect": {
+          "de": "c kommentiert es nur kurz („Lehrer sind auch nur Menschen“), aber a stellt die Aussage vor.",
+          "fr": "c commente brièvement, mais c'est l'animatrice (a) qui énonce ce fait.",
+          "ar": "c تعلّق باختصار فقط بينما المذيعة (a) هي من تذكر هذه النتيجة."
+        }
+      },
+      "h30": {
+        "quote": "F: Weitergedacht bedeutet das natürlich, dass Tests, Klassenarbeiten und Klausuren nicht am Abend korrigiert werden sollten.",
+        "whyCorrect": {
+          "de": "Richtig ist b (Herr Faltenbacher). Er betont, dass Tests und Klausuren nicht abends, sondern möglichst am Vormittag korrigiert werden sollten.",
+          "fr": "La bonne réponse est b (M. Faltenbacher). Il recommande de corriger les copies et devoirs plutôt le matin.",
+          "ar": "الإجابة b (السيد فالتنباخر). يؤكد أنه ينبغي تصحيح الاختبارات صباحاً وليس مساءً."
+        },
+        "whyIncorrect": {
+          "de": "a fragt nach Aufmerksamkeit abends, aber b zieht die Konsequenz für Korrekturen.",
+          "fr": "a parle de l'attention le soir, mais c'est b qui formule la recommandation de corriger le matin.",
+          "ar": "a تتحدث عن الانتباه مساءً، لكن b هو من يوصي بالتصحيح صباحاً."
+        }
+      }
+    },
+    "translations": {
+      "parts": {
+        "1": {
+          "title": {
+            "fr": "Partie 1 : Blog de Marit",
+            "ar": "الجزء 1: مدونة ماريت"
+          },
+          "instructions": {
+            "fr": "Lis le texte et les exercices 1 à 6. Choisis : les affirmations sont-elles vraies (richtig) ou fausses (falsch) ?",
+            "ar": "اقرأ النص والمهام من 1 إلى 6. اختر: هل العبارات صحيحة أم خاطئة؟"
+          },
+          "articles": [
+            {
+              "title": {
+                "fr": "Blog de Marit — Un nouveau départ",
+                "ar": "مدونة ماريت — بداية جديدة"
+              },
+              "body": {
+                "fr": [
+                  "Salut tout le monde !",
+                  "Alors, ceci va être un nouveau départ pour mon blog et aussi pour ma vie. J'ai enfin décidé de changer quelque chose.\nJe ne veux plus rester allongée sur le canapé à regarder la télé.\nJe ne veux plus être paresseuse et ne presque pas faire de sport.\nJe ne veux plus étouffer ma douleur en mangeant.\nJe ne veux plus être grosse.\nJe veux faire plein d'activités, rencontrer des gens sympas et enfin m'aimer. Et je dois — bon gré mal gré — travailler davantage pour l'école.\nJe suis mon propre chef-d'œuvre. Je veux être la seule à en décider.\nMaintenant, il ne me reste plus qu'à tout mettre en pratique. Le tintement de mon bracelet doit toujours me le rappeler. Et j'ai commencé tout cela aujourd'hui.",
+                  "Alors, j'ai mesuré mon poids de départ aujourd'hui : 68 kg pour une taille de 1,56 m. Il faut absolument que ça baisse, et vite. Tout le monde dit que j'exagère, mais je ne les crois pas.",
+                  "Car dans trois semaines, je pars en voyage scolaire : faire de la voile. D'ici là, j'ai besoin d'une silhouette de bikini. Aujourd'hui, je n'ai mangé qu'une tranche de pain complet avec du concentré de tomates et du tabasco, et un toast avec du beurre allégé. Mauvaise idée, mais tant pis ! Maman m'a dit de ne surtout plus recommencer. Elle veut m'aider et passer complètement à une alimentation équilibrée. Toute la famille doit manger au moins cinq petits repas par jour.",
+                  "J'ai aussi fait du sport aujourd'hui. Deux heures d'entraînement de danse. Là-bas, j'ai rencontré mon potentiel partenaire de danse. Il s'appelle Ole et il est super sympa.",
+                  "Sinon, j'ai encore travaillé sur mon mémoire scolaire, j'ai maintenant une page entière. Ça n'a pas l'air beaucoup, je sais, mais j'en suis quand même fière. Le sujet n'était pas aussi intéressant que je l'avais pensé. Pourtant, je ne l'ai pas mis de côté pour discuter inutilement sur Facebook. Dans l'ensemble, c'était une bonne journée et ça fait plaisir de pouvoir enfin aller au lit heureuse. :)",
+                  "Votre Marit !"
+                ],
+                "ar": [
+                  "مرحباً بالجميع!",
+                  "حسناً، ستكون هذه بداية جديدة لمدونتي ولحياتي أيضاً. لقد قررت أخيراً أن أغيّر شيئاً ما.\nلا أريد بعد الآن مجرد الاستلقاء على الأريكة ومشاهدة التلفاز.\nلا أريد أن أكون كسولة وبالكاد أمارس الرياضة.\nلا أريد أن أكبت ألمي بالأكل بعد الآن، ولا أريد أن أبقى سمينة.\nأريد أن أقوم بالكثير من الأنشطة، وأتعرف على أشخاص لطفاء وأحب نفسي أخيراً. وعليّ — شئت أم أبيت — أن أبذل جهداً أكبر للدراسة.\nأنا تحفتي الفنية الخاصة، وأريد أن أكون الوحيدة التي تقرر ذلك.\nالآن عليّ فقط تطبيق كل شيء، ورنين سواري سيذكرني دائماً بذلك. واليوم بدأت فعلاً.",
+                  "لقد قست وزني اليوم: 68 كغ لطول 1.56 م. لا بد أن ينزل هذا الوزن وبسرعة. الجميع يقولون إني أبالغ، لكني لا أصدقهم.",
+                  "فبعد ثلاثة أسابيع سأسافر في رحلة مدرسية للإبحار، وحتى ذلك الحين أريد قواماً رشيقاً. لم آكل اليوم سوى شريحة خبز بالحبوب مع معجون طماطم وتاباسكو، وتوست بزبدة خفيفة. خطأ، ولكن ماذا أفعل؟ قالت أمي ألا أكرر ذلك أبداً، وهي تريد مساعدتي والانتقال بالكامل إلى تغذية متوازنة بحيث تتناول العائلة كلها خمس وجبات صغيرة على الأقل يومياً.",
+                  "مارست الرياضة اليوم أيضاً: ساعتان من تدريب الرقص. وهناك تعرفت على شريكي المحتمل في الرقص، اسمه أوله وهو لطيف جداً.",
+                  "وإضافة إلى ذلك عملت على بحثي المدرسي وأنجزت الآن صفحة كاملة. يبدو ذلك قليلاً لكنني فخورة به رغم ذلك. الموضوع لم يكن شيّقاً كما توقعت، ومع ذلك لم أتركه جانباً للدردشة بلا فائدة على فيسبوك. إجمالاً كان يوماً جميلاً ومن الرائع أن أذهب إلى السرير سعيدة مجدداً. :)",
+                  "ماريت!"
+                ]
+              }
+            }
+          ],
+          "questions": {
+            "1": {
+              "fr": "Marit a décidé de ne plus du tout étudier.",
+              "ar": "قررت ماريت ألا تدرس إطلاقاً بعد الآن."
+            },
+            "2": {
+              "fr": "Dans trois semaines, elle part faire de la voile avec l'école.",
+              "ar": "بعد ثلاثة أسابيع ستسافر مع المدرسة للإبحار."
+            },
+            "3": {
+              "fr": "La mère de Marit la soutient.",
+              "ar": "والدة ماريت تدعمها."
+            },
+            "4": {
+              "fr": "À l'école de danse, Marit a fait la connaissance d'un garçon.",
+              "ar": "تعرفت ماريت في مدرسة الرقص على شاب."
+            },
+            "5": {
+              "fr": "Marit a presque fini son mémoire parce que tout était si intéressant.",
+              "ar": "كادت ماريت تنهي بحثها المدرسي لأن كل شيء كان شيّقاً جداً."
+            },
+            "6": {
+              "fr": "Marit s'est endormie heureuse après longtemps.",
+              "ar": "نامت ماريت سعيدة بعد فترة طويلة."
+            }
+          }
+        },
+        "2": {
+          "title": {
+            "fr": "Partie 2 : Articles de presse",
+            "ar": "الجزء 2: مقالات صحفية"
+          },
+          "instructions": {
+            "fr": "Lis l'article de presse et les exercices 7 à 9. Choisis la bonne réponse a, b ou c.",
+            "ar": "اقرأ المقال الصحفي والمهام من 7 إلى 9. اختر الإجابة الصحيحة أ، ب أو ج."
+          },
+          "instructions2": {
+            "fr": "Lis l'article de presse et les exercices 10 à 12. Choisis la bonne réponse a, b ou c.",
+            "ar": "اقرأ المقال الصحفي والمهام من 10 إلى 12. اختر الإجابة الصحيحة أ، ب أو ج."
+          },
+          "articles": [
+            {
+              "title": {
+                "fr": "De l'art au premier coup d'œil ?",
+                "ar": "فن من النظرة الأولى؟"
+              },
+              "heading": {
+                "fr": "De l'art au premier coup d'œil ?",
+                "ar": "فن من النظرة الأولى؟"
+              },
+              "source": {
+                "fr": "tiré d'un journal autrichien",
+                "ar": "من صحيفة نمساوية"
+              },
+              "body": {
+                "fr": [
+                  "Elle pensait bien faire et a causé de gros dégâts : une femme de ménage a jeté des œuvres d'art d'une valeur de 10 000 euros dans une galerie de la ville italienne de Bari — elle les a prises pour des déchets. Cela peut d'ailleurs arriver, car dans ce cas les œuvres se composaient de journaux, de morceaux de biscuits et de cartons posés sur le sol.",
+                  "Ce n'est d'ailleurs pas la première fois qu'un agent d'entretien zélé jette des œuvres coûteuses : le cas le plus célèbre est le « Coin de graisse » (Fettecke) du célèbre artiste Joseph Beuys. Il est connu pour le fait que ses œuvres ne sont pas reconnaissables comme de l'art au premier regard. Beuys avait étalé cinq kilogrammes de beurre sur le mur d'une salle de l'Académie des beaux-arts de Düsseldorf. Plus tard, le concierge a simplement retiré l'œuvre du mur : le beurre avait vieilli et sentait mauvais.",
+                  "La fin du « Coin de graisse » en a fait l'une des œuvres les plus célèbres de l'artiste. Ce travail a semblé provocateur et a mené à des discussions sur la question de savoir ce qui peut être considéré comme de l'art. Plus tard, l'industrie publicitaire a utilisé cet événement pour faire la publicité d'un produit nettoyant."
+                ],
+                "ar": [
+                  "كانت حسن النية لكنها تسببت بضرر كبير: فقد ألقت عاملة نظافة أعمالاً فنية بقيمة 10,000 يورو في معرض بمدينة باري الإيطالية ظناً منها أنها قمامة. وهذا أمر قد يحدث فعلاً، لأن الأعمال كانت تتكون من صحف وقطع بسكويت وصناديق كرتون موضوعة على الأرض.",
+                  "ولم تكن هذه المرة الأولى التي يتخلص فيها عامل نظافة نشيط من أعمال فنية باهظة: أشهر حالة هي «زاوية الدهن» للفنان الشهير يوزف بويس، المعروف بأن أعماله لا يُعرف أنها فن من النظرة الأولى. فقد دهن بويس خمسة كيلوغرامات من الزبدة على جدار غرفة في أكاديمية الفنون بدوسلدورف، ولاحقاً أزال البواب العمل ببساطة لأن الزبدة فسدت وصارت رائحتها كريهة.",
+                  "جعلت نهاية «زاوية الدهن» هذا العمل من أشهر أعمال الفنان؛ فقد بدا مستفزاً وأثار نقاشات واسعة حول ما يمكن اعتباره فناً. ولاحقاً استغلت شركات الإعلان هذه الحادثة للترويج لأحد منظفات التنظيف."
+                ]
+              }
+            }
+          ],
+          "articles2": [
+            {
+              "title": {
+                "fr": "La chance à l'étranger",
+                "ar": "الفرصة في الخارج"
+              },
+              "heading": {
+                "fr": "La chance à l'étranger",
+                "ar": "الفرصة في الخارج"
+              },
+              "source": {
+                "fr": "tiré d'un magazine en ligne allemand",
+                "ar": "من مجلة إلكترونية ألمانية"
+              },
+              "body": {
+                "fr": [
+                  "Elle venait tout juste de décrocher son diplôme de Realschule — mais Sarah Lehmann, 17 ans, originaire de Cuxhaven, n'avait aucune idée de la suite après l'école. Pas étonnant : elle ne voulait pas faire d'apprentissage et le lycée (Gymnasium) était hors de question pour elle. Finalement, elle a décidé de passer une année à l'étranger : aller à l'école en Espagne et vivre de nouvelles expériences, tel était son plan.",
+                  "Comme Sarah, des centaines d'élèves en Allemagne prennent cette décision chaque année : ils vivent plusieurs mois à l'étranger et fréquentent des écoles ou internats en Angleterre, en France ou en Italie. Différentes organisations aident à trouver des écoles et des familles d'accueil. Pour beaucoup d'élèves, c'est l'occasion idéale d'apprendre une langue vite et bien. « Au début, je ne comprenais presque rien », raconte Sarah. « Mais au bout de trois mois, je pouvais déjà bien communiquer. » Le fait de vivre dans une famille d'accueil rend tout plus facile. Elle s'y sent vraiment chez elle et découvre ainsi la vie à Barcelone. « Je ne peux que recommander une telle année à l'étranger », dit-elle avec le sourire."
+                ],
+                "ar": [
+                  "كانت قد حصلت للتو على شهادة المدرسة الإعدادية (ريال شوله)، لكن سارة ليمان (17 عاماً من كوكسهافن) لم تكن تعرف كيف ستكمل بعد المدرسة؛ فلم ترغب في التدريب المهني ولم تكن الثانوية خياراً لها. وفي النهاية قررت قضاء عام في الخارج: الذهاب إلى المدرسة في إسبانيا واكتساب خبرات جديدة.",
+                  "ومثل سارة يقرر مئات الطلاب في ألمانيا كل عام العيش لعدة أشهر في الخارج والالتحاق بمدارس أو داخليات في إنجلترا أو فرنسا أو إيطاليا، وتساعد منظمات مختلفة في إيجاد المدارس والعائلات المضيفة. بالنسبة لكثيرين، هذه هي الفرصة المثالية لتعلم لغة بسرعة وإتقان. تقول سارة: «في البداية لم أفهم شيئاً تقريباً، لكن بعد ثلاثة أشهر صرت أتواصل جيداً.» والسكن مع عائلة مضيفة يسهّل كل شيء حيث تشعر وكأنها في بيتها وتتعرف على الحياة في برشلونة، وتنصح بهذه التجربة بشدة."
+                ]
+              }
+            }
+          ],
+          "questions": {
+            "7": {
+              "fr": "Ce texte parle de ...",
+              "ar": "يدور هذا النص حول ...",
+              "options": {
+                "fr": [
+                  "l'art qu'on reconnaît immédiatement comme de l'art.",
+                  "une femme de ménage qui est aussi artiste.",
+                  "des œuvres d'art inhabituelles."
+                ],
+                "ar": [
+                  "فن يمكن التعرف عليه فوراً كفن.",
+                  "عاملة نظافة تعمل فنانة أيضاً.",
+                  "أعمال فنية غير عادية."
+                ]
+              }
+            },
+            "8": {
+              "fr": "Joseph Beuys ...",
+              "ar": "يوزف بويس ...",
+              "options": {
+                "fr": [
+                  "aime manger du beurre.",
+                  "a créé une œuvre d'art en beurre.",
+                  "travaillait en collaboration avec le concierge."
+                ],
+                "ar": [
+                  "يحب أكل الزبدة.",
+                  "صنع عملاً فنياً من الزبدة.",
+                  "عمل بالتعاون مع البواب."
+                ]
+              }
+            },
+            "9": {
+              "fr": "Il y a eu beaucoup de discussions ...",
+              "ar": "دارت نقاشات كثيرة ...",
+              "options": {
+                "fr": [
+                  "sur l'art.",
+                  "avec le concierge.",
+                  "sur les artistes gros."
+                ],
+                "ar": [
+                  "حول الفن.",
+                  "مع البواب.",
+                  "حول الفنانين السمينين."
+                ]
+              }
+            }
+          },
+          "questions2": {
+            "10": {
+              "fr": "Ce texte explique que de nombreux jeunes ...",
+              "ar": "يتحدث النص عن أن العديد من الشباب ...",
+              "options": {
+                "fr": [
+                  "veulent aller en Espagne après le diplôme de Realschule.",
+                  "ont la chance de vivre une année entière à l'étranger.",
+                  "n'aiment pas vivre chez des familles d'accueil à l'étranger."
+                ],
+                "ar": [
+                  "يريدون السفر إلى إسبانيا بعد شهادة الإعدادية.",
+                  "لديهم الفرصة للعيش عاماً كاملاً في الخارج.",
+                  "لا يحبون السكن لدى عائلات مضيفة في الخارج."
+                ]
+              }
+            },
+            "11": {
+              "fr": "Beaucoup d'élèves allemands ...",
+              "ar": "العديد من الطلاب الألمان ...",
+              "options": {
+                "fr": [
+                  "peuvent aller à l'école à l'étranger.",
+                  "ne veulent pas apprendre la langue du pays d'accueil.",
+                  "habitent au moins trois mois à Barcelone."
+                ],
+                "ar": [
+                  "يمكنهم الذهاب إلى المدرسة في الخارج.",
+                  "لا يريدون تعلم لغة البلد المضيف.",
+                  "يسكنون ثلاثة أشهر على الأقل في برشلونة."
+                ]
+              }
+            },
+            "12": {
+              "fr": "Sarah Lehmann est d'avis que ...",
+              "ar": "ترى سارة ليمان أن ...",
+              "options": {
+                "fr": [
+                  "une telle année à l'étranger ne convient pas à tout le monde.",
+                  "la vie dans une famille d'accueil est fatigante.",
+                  "une telle expérience en vaut la peine."
+                ],
+                "ar": [
+                  "سنة في الخارج لا تناسب الجميع.",
+                  "الحياة مع عائلة مضيفة متعبة.",
+                  "مثل هذه التجربة تستحق العناء."
+                ]
+              }
+            }
+          }
+        },
+        "3": {
+          "title": {
+            "fr": "Partie 3 : Petites annonces (Sport)",
+            "ar": "الجزء 3: إعلانات (الرياضة)"
+          },
+          "instructions": {
+            "fr": "Lis les situations 13 à 19 et les annonces a à j. Choisis quelle annonce correspond à chaque situation (chaque annonce une seule fois ; écris 0 si aucune annonce ne convient).",
+            "ar": "اقرأ المواقف من 13 إلى 19 والإعلانات من a إلى j. اختر الإعلان المناسب لكل موقف (كل إعلان مرة واحدة فقط، واكتب 0 إذا لم يناسب أي إعلان)."
+          },
+          "situationContext": {
+            "fr": "Pour tes amis et connaissances, le sport est important au quotidien. Ils cherchent des offres adaptées à leurs activités sportives.",
+            "ar": "الرياضة مهمة في الحياة اليومية لأصدقائك ومعارفك، وهم يبحثون عن عروض مناسبة لنشاطهم الرياضي."
+          },
+          "example": {
+            "fr": "Max fait du skateboard et veut s'y consacrer intensivement pendant les vacances d'été.",
+            "ar": "ماكس يمارس التزلج على اللوح ويريد التفرغ له بشكل مكثف في عطلة الصيف."
+          },
+          "ads": {
+            "a": {
+              "fr": "SPORT-MODE MARLEN — Vêtements de randonnée – Tenues traditionnelles – Articles cadeaux – Jouets – Droguerie – Tabac – Journaux. Oberbozen, Tél. 0471 345255, modemarlen@dnet.it",
+              "ar": "سبورت-موده مارلين — ملابس المشي والرحلات – أزياء تقليدية – هدايا – ألعاب – مستحضرات – تبغ – صحف. أوبر بوتسن، هاتف 0471 345255، modemarlen@dnet.it"
+            },
+            "A": {
+              "fr": "SPORT-MODE MARLEN — Vêtements de randonnée – Tenues traditionnelles – Articles cadeaux – Jouets – Droguerie – Tabac – Journaux. Oberbozen, Tél. 0471 345255, modemarlen@dnet.it",
+              "ar": "سبورت-موده مارلين — ملابس المشي والرحلات – أزياء تقليدية – هدايا – ألعاب – مستحضرات – تبغ – صحف. أوبر بوتسن، هاتف 0471 345255، modemarlen@dnet.it"
+            },
+            "b": {
+              "fr": "Vélo pour adolescent — 24 pouces, peu utilisé, 5 vitesses, Shimano, bleu foncé, 130 €, Tél. 089/7659435",
+              "ar": "دراجة للشباب — مقاس 24 بوصة، قليلة الاستعمال، 5 سرعات، شيمانو، أزرق داكن، 130 يورو، هاتف 089/7659435"
+            },
+            "B": {
+              "fr": "Vélo pour adolescent — 24 pouces, peu utilisé, 5 vitesses, Shimano, bleu foncé, 130 €, Tél. 089/7659435",
+              "ar": "دراجة للشباب — مقاس 24 بوصة، قليلة الاستعمال، 5 سرعات، شيمانو، أزرق داكن، 130 يورو، هاتف 089/7659435"
+            },
+            "c": {
+              "fr": "Recherche vélo de course, même ancien et nécessitant des réparations, à venir chercher sur place, Tél. 08104-589654",
+              "ar": "مطلوب دراجة سباق، حتى لو كانت قديمة وتحتاج إلى إصلاح، الاستلام شخصياً، هاتف 08104-589654"
+            },
+            "C": {
+              "fr": "Recherche vélo de course, même ancien et nécessitant des réparations, à venir chercher sur place, Tél. 08104-589654",
+              "ar": "مطلوب دراجة سباق، حتى لو كانت قديمة وتحتاج إلى إصلاح، الاستلام شخصياً، هاتف 08104-589654"
+            },
+            "d": {
+              "fr": "Fan de Schalke et collectionneur de football recherche anciens billets d'entrée, images de collection, journaux de stade et programmes d'avant 1980. Tél. 0421/6959124",
+              "ar": "مشجع لنادي شالكه وهاوي جمع تذكارات كرة القدم يبحث عن تذاكر دخول قديمة، صور، صحف ملاعب وبرامج قبل عام 1980. هاتف 0421/6959124"
+            },
+            "D": {
+              "fr": "Fan de Schalke et collectionneur de football recherche anciens billets d'entrée, images de collection, journaux de stade et programmes d'avant 1980. Tél. 0421/6959124",
+              "ar": "مشجع لنادي شالكه وهاوي جمع تذكارات كرة القدم يبحث عن تذاكر دخول قديمة، صور، صحف ملاعب وبرامج قبل عام 1980. هاتف 0421/6959124"
+            },
+            "e": {
+              "fr": "Donna FS 1.0 — VTT femme à suspension intégrale, frein à disque hydraulique Magura MT2, dérailleur 30 vitesses, pneus Continental X-King, 1 599 €. Radwelt, 86153 Augsbourg, Proviantbachstraße, lun–sam 10h–20h",
+              "ar": "دونا FS 1.0 — دراجة جبلية نسائية بنظام تعليق كامل، فرامل قرصية هيدروليكية، 30 سرعة، إطارات كونتيننتال، 1599 يورو. رادفيلت، أوغسبورغ، من الإثنين إلى السبت 10–20"
+            },
+            "E": {
+              "fr": "Donna FS 1.0 — VTT femme à suspension intégrale, frein à disque hydraulique Magura MT2, dérailleur 30 vitesses, pneus Continental X-King, 1 599 €. Radwelt, 86153 Augsbourg, Proviantbachstraße, lun–sam 10h–20h",
+              "ar": "دونا FS 1.0 — دراجة جبلية نسائية بنظام تعليق كامل، فرامل قرصية هيدروليكية، 30 سرعة، إطارات كونتيننتال، 1599 يورو. رادفيلت، أوغسبورغ، من الإثنين إلى السبت 10–20"
+            },
+            "f": {
+              "fr": "700 km de pistes cyclables balisées vous invitent à explorer Munich à vélo. Et si le chemin devient trop long, vous pouvez emporter votre vélo avec un billet adapté dans les S-Bahn et U-Bahn indiqués. Munich, Office de la jeunesse. Infos : Zentralländstraße 28, Tél. 089 23615050",
+              "ar": "700 كم من مسارات الدراجات المعلّمة تدعوك لاستكشاف ميونخ بالدراجة. وإذا طال الطريق يمكنك اصطحاب دراجتك بتذكرة مناسبة في قطارات S-Bahn وU-Bahn المخصصة. مكتب شباب ميونخ، هاتف 089 23615050"
+            },
+            "F": {
+              "fr": "700 km de pistes cyclables balisées vous invitent à explorer Munich à vélo. Et si le chemin devient trop long, vous pouvez emporter votre vélo avec un billet adapté dans les S-Bahn et U-Bahn indiqués. Munich, Office de la jeunesse. Infos : Zentralländstraße 28, Tél. 089 23615050",
+              "ar": "700 كم من مسارات الدراجات المعلّمة تدعوك لاستكشاف ميونخ بالدراجة. وإذا طال الطريق يمكنك اصطحاب دراجتك بتذكرة مناسبة في قطارات S-Bahn وU-Bahn المخصصة. مكتب شباب ميونخ، هاتف 089 23615050"
+            },
+            "g": {
+              "fr": "Taekwondo — Apprentissage ludique des techniques et positions de base de l'art martial coréen traditionnel. Force et concentration rencontrent plaisir et action ! Lieu : Haidhausen, Einsteinstr. 90. Horaire : mardi 15h–16h. Association évangélique d'aide à la jeunesse de Munich",
+              "ar": "تايكوندو — تعلم ممتع للتقنيات والوضعيات الأساسية لفن القتال الكوري التقليدي. القوة والتركيز مع المتعة والحركة! المكان: هايدهاوزن، شارع أينشتاين 90. الموعد: الثلاثاء 15–16. جمعية رعاية الشباب في ميونخ"
+            },
+            "G": {
+              "fr": "Taekwondo — Apprentissage ludique des techniques et positions de base de l'art martial coréen traditionnel. Force et concentration rencontrent plaisir et action ! Lieu : Haidhausen, Einsteinstr. 90. Horaire : mardi 15h–16h. Association évangélique d'aide à la jeunesse de Munich",
+              "ar": "تايكوندو — تعلم ممتع للتقنيات والوضعيات الأساسية لفن القتال الكوري التقليدي. القوة والتركيز مع المتعة والحركة! المكان: هايدهاوزن، شارع أينشتاين 90. الموعد: الثلاثاء 15–16. جمعية رعاية الشباب في ميونخ"
+            },
+            "h": {
+              "fr": "Triathlon en plein air — Disciplines proposées : tir à l'arc, parcours de VTT et escalade de caisses. Des moniteurs expérimentés sont présents à chaque poste pour montrer la bonne technique et vous assurer. Baudrier, casque, arc et flèches ou VTT fournis gratuitement. Ouvert à tous dès 8 ans. Dim. 7 juillet, Königsplatz, www.muenchner-sportfestival.de",
+              "ar": "ترياثلون في الهواء الطلق — يضم الرماية بالقوس، مسار الدراجات الجبلية وتسلق الصناديق. يتوفر مدربون ذوو خبرة في كل محطة لتعليم التقنية وتأمين المشاركين. الخوذة، القوس والدراجات الجبلية تُوفر مجاناً. مفتوح للجميع من عمر 8 سنوات. الأحد 7 يوليو، كونيغسبلاتس."
+            },
+            "H": {
+              "fr": "Triathlon en plein air — Disciplines proposées : tir à l'arc, parcours de VTT et escalade de caisses. Des moniteurs expérimentés sont présents à chaque poste pour montrer la bonne technique et vous assurer. Baudrier, casque, arc et flèches ou VTT fournis gratuitement. Ouvert à tous dès 8 ans. Dim. 7 juillet, Königsplatz, www.muenchner-sportfestival.de",
+              "ar": "ترياثلون في الهواء الطلق — يضم الرماية بالقوس، مسار الدراجات الجبلية وتسلق الصناديق. يتوفر مدربون ذوو خبرة في كل محطة لتعليم التقنية وتأمين المشاركين. الخوذة، القوس والدراجات الجبلية تُوفر مجاناً. مفتوح للجميع من عمر 8 سنوات. الأحد 7 يوليو، كونيغسبلاتس."
+            },
+            "i": {
+              "fr": "skaterfeeling — Offres : grande piste, anneau de 400 m, Fun Parks avec de nombreux modules (Half-pipe, Mini Ramp, Quarterpipe, Fun Box, etc.). Centre de glace et sports fun Est, du 27.4 au 15.9. Horaires : lun–ven 9h–21h30, sam/dim/fériés 11h30–21h30. Tram 19 ou Bus 57, www.sport-muenchen.de",
+              "ar": "سكيت فيلينغ — العروض: مساحة تزلج واسعة، مضمار 400 م، حدائق تزلج بعوائق متنوعة (هاف بايب وغيرها). مركز الجليد والرياضات الترفيهية شرق ميونخ من 27.4 إلى 15.9. يومياً من الإثنين إلى الجمعة 9:00–21:30 والسبت والأحد 11:30–21:30."
+            },
+            "I": {
+              "fr": "skaterfeeling — Offres : grande piste, anneau de 400 m, Fun Parks avec de nombreux modules (Half-pipe, Mini Ramp, Quarterpipe, Fun Box, etc.). Centre de glace et sports fun Est, du 27.4 au 15.9. Horaires : lun–ven 9h–21h30, sam/dim/fériés 11h30–21h30. Tram 19 ou Bus 57, www.sport-muenchen.de",
+              "ar": "سكيت فيلينغ — العروض: مساحة تزلج واسعة، مضمار 400 م، حدائق تزلج بعوائق متنوعة (هاف بايب وغيرها). مركز الجليد والرياضات الترفيهية شرق ميونخ من 27.4 إلى 15.9. يومياً من الإثنين إلى الجمعة 9:00–21:30 والسبت والأحد 11:30–21:30."
+            },
+            "j": {
+              "fr": "Mike's Bike Rentals — Voir plus, profiter du tourisme sans stress ! Munich sur un vélo Cruiser confortable. Location de vélos près du Hofbräuhaus. 5 € + 2 € par heure, carte de circuits incluse. Notre service : plan de ville avec itinéraires et sites incontournables. Ouvert tous les jours 10h–20h, Tél. 07172 8520660",
+              "ar": "تأجير دراجات مايك — شاهد أكثر واستمتع بالسياحة بلا توتر! ميونخ على دراجة مريحة قرب هوفبرويهاوس. 5 يورو + 2 يورو لكل ساعة شاملة خريطة الجولات. خدمة خريطة ممتازة بمسارات ومعالم المدينة. مفتوح يومياً 10:00–20:00، هاتف 07172 8520660"
+            },
+            "J": {
+              "fr": "Mike's Bike Rentals — Voir plus, profiter du tourisme sans stress ! Munich sur un vélo Cruiser confortable. Location de vélos près du Hofbräuhaus. 5 € + 2 € par heure, carte de circuits incluse. Notre service : plan de ville avec itinéraires et sites incontournables. Ouvert tous les jours 10h–20h, Tél. 07172 8520660",
+              "ar": "تأجير دراجات مايك — شاهد أكثر واستمتع بالسياحة بلا توتر! ميونخ على دراجة مريحة قرب هوفبرويهاوس. 5 يورو + 2 يورو لكل ساعة شاملة خريطة الجولات. خدمة خريطة ممتازة بمسارات ومعالم المدينة. مفتوح يومياً 10:00–20:00، هاتف 07172 8520660"
+            }
+          },
+          "questions": {
+            "13": {
+              "fr": "Jan, 13 ans, souhaite acheter un vélo d'occasion, mais en bon état.",
+              "ar": "يان البالغ 13 عاماً يريد شراء دراجة مستعملة لكنها بحالة جيدة.",
+              "text": {
+                "fr": "Jan, 13 ans, souhaite acheter un vélo d'occasion, mais en bon état.",
+                "ar": "يان البالغ 13 عاماً يريد شراء دراجة مستعملة لكنها بحالة جيدة."
+              }
+            },
+            "14": {
+              "fr": "La grande sœur de Sofie aime faire des randonnées à vélo en montagne et cherche un vélo neuf.",
+              "ar": "أخت صوفي الكبرى تحب رحلات الدراجات في الجبال وتبحث عن دراجة جديدة.",
+              "text": {
+                "fr": "La grande sœur de Sofie aime faire des randonnées à vélo en montagne et cherche un vélo neuf.",
+                "ar": "أخت صوفي الكبرى تحب رحلات الدراجات في الجبال وتبحث عن دراجة جديدة."
+              }
+            },
+            "15": {
+              "fr": "Jonas préfère le cyclisme. Il cherche une occasion de combiner son sport favori avec d'autres sports.",
+              "ar": "يوناس يفضل ركوب الدراجات ويبحث عن فرصة للجمع بين رياضته المفضلة ورياضات أخرى.",
+              "text": {
+                "fr": "Jonas préfère le cyclisme. Il cherche une occasion de combiner son sport favori avec d'autres sports.",
+                "ar": "يوناس يفضل ركوب الدراجات ويبحث عن فرصة للجمع بين رياضته المفضلة ورياضات أخرى."
+              }
+            },
+            "16": {
+              "fr": "Antonia s'intéresse aux arts martiaux. Comme elle a peu de temps en semaine, elle cherche un cours le week-end.",
+              "ar": "أنتونيا مهتمة بفنون القتال، ولأنها مشغولة خلال الأسبوع تبحث عن دورة في عطلة نهاية الأسبوع.",
+              "text": {
+                "fr": "Antonia s'intéresse aux arts martiaux. Comme elle a peu de temps en semaine, elle cherche un cours le week-end.",
+                "ar": "أنتونيا مهتمة بفنون القتال، ولأنها مشغولة خلال الأسبوع تبحث عن دورة في عطلة نهاية الأسبوع."
+              }
+            },
+            "17": {
+              "fr": "Felix habite à Munich et souhaite faire de longues randonnées à vélo avec ses amis.",
+              "ar": "فيليكس يسكن في ميونخ ويريد القيام برحلات طويلة بالدراجة مع أصدقائه.",
+              "text": {
+                "fr": "Felix habite à Munich et souhaite faire de longues randonnées à vélo avec ses amis.",
+                "ar": "فيليكس يسكن في ميونخ ويريد القيام برحلات طويلة بالدراجة مع أصدقائه."
+              }
+            },
+            "18": {
+              "fr": "La mère de Tobias vient d'adhérer à un club de randonnée et a besoin de vêtements adaptés.",
+              "ar": "والدة توبياس انضمت حديثاً لنادي مشي وتحتاج إلى ملابس مناسبة.",
+              "text": {
+                "fr": "La mère de Tobias vient d'adhérer à un club de randonnée et a besoin de vêtements adaptés.",
+                "ar": "والدة توبياس انضمت حديثاً لنادي مشي وتحتاج إلى ملابس مناسبة."
+              }
+            },
+            "19": {
+              "fr": "Lukas reçoit des amis de Cologne très sportifs. Ses amis veulent louer des vélos et découvrir la ville.",
+              "ar": "لوكاس يستضيف أصدقاء رياضيين من كولونيا يريدون استئجار دراجات والتعرف على المدينة.",
+              "text": {
+                "fr": "Lukas reçoit des amis de Cologne très sportifs. Ses amis veulent louer des vélos et découvrir la ville.",
+                "ar": "لوكاس يستضيف أصدقاء رياضيين من كولونيا يريدون استئجار دراجات والتعرف على المدينة."
+              }
+            }
+          }
+        },
+        "4": {
+          "title": {
+            "fr": "Partie 4 : Courriers des lecteurs (Dauphins au zoo)",
+            "ar": "الجزء 4: رسائل القراء (الدلافين في حديقة الحيوان)"
+          },
+          "instructions": {
+            "fr": "Lis les textes 20 à 26. Choisis : la personne est-elle favorable à ce que les dauphins vivent au zoo ?",
+            "ar": "اقرأ النصوص من 20 إلى 26. اختر: هل الشخص مؤيد لعيش الدلافين في حديقة الحيوان؟"
+          },
+          "situationContext": {
+            "fr": "Dans un magazine, tu lis des avis sur la question de savoir si un zoo doit être autorisé à garder des dauphins dans un delphinarium.",
+            "ar": "تقرأ في مجلة آراء حول ما إذا كان يُسمح لحديقة الحيوان بالاحتفاظ بالدلافين في حوض دلافين."
+          },
+          "guidingQuestion": {
+            "fr": "La personne est-elle POUR que les dauphins vivent au zoo ?",
+            "ar": "هل الشخص مؤيد لعيش الدلافين في حديقة الحيوان؟"
+          },
+          "example": {
+            "who": "Alice, 17 ans, Schwäbisch Hall",
+            "text": {
+              "fr": "Dans un delphinarium, on s'occupe des dauphins lorsqu'ils sont malades. Dans la nature, les animaux faibles n'ont aucune chance de survivre. Beaucoup finissent dans des filets de pêche et ne peuvent plus se libérer ; ne pouvant plus remonter respirer, ils meurent dans d'atroces souffrances.",
+              "ar": "في حوض الدلافين يتم الاعتناء بها عند المرض، أما في البرية فليس للحيوانات الضعيفة فرصة للنجاة، وكثير منها يعلق في شباك الصيد ويموت بعذاب."
+            }
+          },
+          "letters": {
+            "20": {
+              "who": "Friedrich, 47 ans, Weimar",
+              "text": {
+                "fr": "Les dauphins au zoo sont importants pour la recherche. Presque tout ce que nous savons sur les dauphins provient d'études réalisées dans les zoos. Si un dauphin s'échoue quelque part aujourd'hui, les vétérinaires savent immédiatement comment l'aider — uniquement parce que nous les avons étudiés dans les delphinariums.",
+                "ar": "الدلافين في حدائق الحيوان مهمة للبحث العلمي؛ فكل ما نعرفه تقريباً عنها جاء من دراسات في الحدائق. وعندما يجنح دولفين اليوم يعرف الأطباء فوراً كيف يساعدونه بفضل أبحاثنا في أحواض الدلافين."
+              }
+            },
+            "21": {
+              "who": "Timothy, 16 ans, Schaffhouse",
+              "text": {
+                "fr": "J'ai vu combien il y a peu de place dans les bassins. Dans aucun delphinarium au monde les animaux ne peuvent plonger tranquillement ou nager droit devant pendant des minutes. En plus, les dauphins ont un système d'écholocalisation qui ne fonctionne pas en bassin car les signaux rebondissent sans cesse sur les parois, ce qui les désoriente et les rend même malades.",
+                "ar": "رأيت كم أن المساحة ضيقة في الأحواض؛ فلا يمكن للدلافين الغوص بحرية أو السباحة طويلاً، كما أن نظام الصدى لديها لا يعمل بسبب ارتداد الإشارات عن الجدران مما يربكها ويصيبها بالمرض."
+              }
+            },
+            "22": {
+              "who": "Kathi, 16 ans, Vienne",
+              "text": {
+                "fr": "Je trouve judicieux de garder des dauphins au zoo. Grâce à eux, les visiteurs peuvent être sensibilisés à la pollution des océans. En voyant ces animaux intelligents, on comprend beaucoup mieux que leur habitat naturel est en danger qu'en lisant des statistiques sèches sur les déchets et le bruit dans les océans.",
+                "ar": "أرى من المفيد تربية الدلافين في حديقة الحيوان، فبمساعدتها يمكن توعية الزوار بتلوث البحار؛ فعند رؤية هذه الحيوانات الذكية يفهم الناس خطر تدمير بيئتها أفضل بكثير من قراءة إحصاءات جافة."
+              }
+            },
+            "23": {
+              "who": "Antonia, 14 ans, Halle",
+              "text": {
+                "fr": "Je suis toujours triste quand je vois ou lis que dans certains delphinariums les animaux doivent même faire des tours, comme jouer avec des ballons ou tirer de petits bateaux avec des enfants dedans. Cela n'a rien à voir avec leur vie dans leur milieu naturel.",
+                "ar": "أحزن دائماً عندما أرى أو أقرأ أن الدلافين في بعض الأحواض تُجبر على تقديم عروض كاللعب بالكرات أو جر قوارب صغيرة فيها أطفال؛ فهذا لا علاقة له بحياتها الطبيعية."
+              }
+            },
+            "24": {
+              "who": "Eva, 32 ans, Duisbourg",
+              "text": {
+                "fr": "Je suis soigneuse animalière et je dois dire que nous observons attentivement le comportement des dauphins : ils jouent ensemble et paraissent totalement détendus. Nous analysons aussi leur taux de cortisol (hormone du stress) et remarquons vite s'il y a un problème. Nos animaux vont bien et s'amusent autant que nos visiteurs.",
+                "ar": "أنا مربية حيوانات وأؤكد أننا نراقب سلوك الدلافين بدقة: إنها تلعب معاً وتبدو مسترخية تماماً، ونفحص هرمون التوتر لديها ونلاحظ أي مشكلة فوراً. حيواناتنا بخير وتستمتع مثل الزوار."
+              }
+            },
+            "25": {
+              "who": "Ben, 25 ans, Lübeck",
+              "text": {
+                "fr": "Les dauphins sont des animaux intelligents. Dans un espace aussi étroit, ils s'ennuient vite. Que se passe-t-il si deux dauphins ne s'entendent pas ? J'ai entendu dire qu'ils se battent alors. En pleine mer, le plus faible pourrait s'éloigner et se retirer ; dans un bassin en béton, c'est impossible.",
+                "ar": "الدلافين حيوانات ذكية وتشعر بالملل سريعاً في مساحة ضيقة. وإذا لم يتفق دولفينان فإنهما يتشاجران؛ في البحر المفتوح يمكن للأضعف الابتعاد، أما في حوض إسمنتي فهذا مستحيل."
+              }
+            },
+            "26": {
+              "who": "Tizia, 19 ans, Flensbourg",
+              "text": {
+                "fr": "La mission des zoos est normalement de transmettre des informations sur les animaux : comment ils se nourrissent et réagissent face aux prédateurs. Mais au zoo le quotidien est tout autre : les dauphins ne chassent pas leur nourriture eux-mêmes, ils la reçoivent chaque jour à la même heure. Ce n'est absolument pas naturel.",
+                "ar": "مهمة حدائق الحيوان أصلاً نقل معلومات عن حياة الحيوانات وتغذيتها، لكن الحياة في الحديقة مختلفة تماماً: فالدلافين لا تصطاد طعامها بنفسها بل تحصل عليه يومياً في نفس الوقت، وهذا غير طبيعي إطلاقاً."
+              }
+            }
+          }
+        },
+        "5": {
+          "title": {
+            "fr": "Partie 5 : Règlement scolaire (Hauptschule Riemke)",
+            "ar": "الجزء 5: النظام المدرسي ونظام الاستراحة"
+          },
+          "instructions": {
+            "fr": "Lis les questions 27 à 30 et le texte correspondant. Choisis la bonne réponse a, b ou c.",
+            "ar": "اقرأ المهام من 27 إلى 30 والنص المرفق. اختر الإجابة الصحيحة أ، ب أو ج."
+          },
+          "situationContext": {
+            "fr": "Tu es nouveau à l'école et tu veux savoir comment bien t'y comporter.",
+            "ar": "أنت طالب جديد في المدرسة وتريد معرفة كيفية التصرف الصحيح فيها."
+          },
+          "articles": [
+            {
+              "title": {
+                "fr": "Règlement de l'école et des récréations — Hauptschule Riemke",
+                "ar": "نظام المدرسة والاستراحات — مدرسة Hauptschule Riemke"
+              },
+              "body": {
+                "fr": [
+                  "Nous souhaitons tous nous rencontrer dans notre école avec <strong>respect</strong>, <strong>ouverture</strong> et <strong>tolérance</strong>, et accueillir chaque personne quelle que soit son origine ou sa religion. Il est nécessaire de nous respecter mutuellement."
+                ],
+                "ar": [
+                  "نرغب جميعاً في التعامل بمدرستنا بـ<strong>الاحترام</strong> و<strong>الانفتاح</strong> و<strong>التسامح</strong> والترحيب بكل إنسان بغض النظر عن أصله أو دينه. فمن الضروري أن نحترم بعضنا البعض."
+                ]
+              },
+              "sections": [
+                {
+                  "title": {
+                    "fr": "Comportement à l'école",
+                    "ar": "السلوك في المدرسة"
+                  },
+                  "items": {
+                    "fr": [
+                      "La <strong>propreté</strong> et l'<strong>entretien de notre école</strong> nous tiennent particulièrement à cœur. Veille également à cela.",
+                      "Quiconque <strong>endommage du matériel</strong> doit payer pour le préjudice causé. En cas de destruction volontaire, des sanctions sont à prévoir.",
+                      "Les <strong>récréations par temps de pluie</strong> sont annoncées par un signal sonore. Tous les élèves restent au rez-de-chaussée.",
+                      "La <strong>surveillance des enseignants</strong> est soutenue par deux élèves des classes terminales. Le changement des élèves volontaires a lieu chaque semaine. Les élèves portent des rubans distinctifs.",
+                      "L'<strong>utilisation de téléphones portables et d'appareils électroniques est interdite</strong> pendant tout le temps scolaire. En cas d'urgence, le <strong>téléphone de l'école</strong> est disponible au secrétariat."
+                    ],
+                    "ar": [
+                      "تُعد <strong>النظافة</strong> و<strong>الحفاظ على مدرستنا</strong> أمرين في غاية الأهمية لنا. يرجى منك مراعاة ذلك أيضاً.",
+                      "كل من <strong>يُتلف ممتلكات</strong> يجب عليه دفع ثمن الضرر. وفي حالة التخريب المتعمد تُتخذ إجراءات عقابية.",
+                      "يُعلن عن <strong>استراحات المطر</strong> عبر إشارة صوتية، ويبقى جميع الطلاب والطالبات في الطابق الأرضي.",
+                      "يدعم <strong>مراقبة المعلمين</strong> طالبان من الصفوف النهائية، ويتم تبديلهما أسبوعياً، ويرتديان شرائط للتمييز.",
+                      "<strong>يُمنع استخدام الهواتف المحمولة والأجهزة الإلكترونية</strong> طوال الدوام المدرسي. وللحالات الطارئة يتوفر <strong>هاتف المدرسة</strong> في السكرتارية."
+                    ]
+                  }
+                },
+                {
+                  "title": {
+                    "fr": "Règlement des récréations",
+                    "ar": "نظام الاستراحات"
+                  },
+                  "items": {
+                    "fr": [
+                      "Pendant les <strong>pauses de 5 minutes</strong>, tout le monde reste dans la salle de classe, sauf pour changer de salle ou aller aux toilettes.",
+                      "Au <strong>signal lumineux</strong>, chacun rejoint les salles de cours. Ce n'est qu'à ce moment que l'accès au gymnase ou à la piscine est ouvert.",
+                      "Pendant les <strong>grandes récréations</strong>, tous les élèves quittent les salles de classe pour des raisons de santé et d'assurance.",
+                      "Les <strong>salles de classe</strong> sont fermées à clé pendant la récréation et ne peuvent être rouvertes qu'à la fin de la pause par l'enseignant de surveillance.",
+                      "Les <strong>pauses</strong> peuvent être passées dans les cours d'école, dans et devant le BOHA-Café, à la bibliothèque et dans le grand hall (Aula)."
+                    ],
+                    "ar": [
+                      "في <strong>استراحات الخمس دقائق</strong> يبقى الجميع في الصف، إلا إذا كان عليهم تبديل القاعة أو الذهاب إلى دورة المياه.",
+                      "عند <strong>الإشارة الضوئية</strong> يتجه الجميع إلى قاعات الدراسة، وعندها فقط يُسمح بالتوجه إلى الصالة الرياضية أو المسبح.",
+                      "يغادر جميع الطلاب والطالبات الصفوف في <strong>الاستراحات الكبيرة</strong> لأسباب صحية وتأمينية.",
+                      "تكون <strong>قاعات الصفوف</strong> مقفلة أثناء الاستراحة ولا يُعاد فتحها إلا في نهايتها من قِبل المعلم المناوب.",
+                      "يمكن قضاء <strong>الاستراحات</strong> في ساحات المدرسة، داخل وأمام مقهى BOHA، وفي المكتبة وفي القاعة الكبرى."
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "questions": {
+            "27": {
+              "fr": "Celui qui casse quelque chose à l'école ...",
+              "ar": "من يكسر شيئاً في المدرسة ...",
+              "options": {
+                "fr": [
+                  "doit rester dans le bâtiment.",
+                  "n'a rien à payer.",
+                  "est financièrement responsable du dommage."
+                ],
+                "ar": [
+                  "يجب أن يبقى داخل المبنى.",
+                  "لا يدفع شيئاً.",
+                  "يكون مسؤولاً مالياً عن الضرر."
+                ]
+              }
+            },
+            "28": {
+              "fr": "Pendant la grande récréation ...",
+              "ar": "في الاستراحة الكبيرة ...",
+              "options": {
+                "fr": [
+                  "les élèves ont aussi le droit de s'asseoir au café.",
+                  "on a seulement le droit de rester dans la cour.",
+                  "il faut faire ses devoirs à la bibliothèque."
+                ],
+                "ar": [
+                  "يُسمح للطلاب بالجلوس في المقهى أيضاً.",
+                  "يُسمح بالبقاء في ساحة المدرسة فقط.",
+                  "يجب حل الواجبات في المكتبة."
+                ]
+              }
+            },
+            "29": {
+              "fr": "La Hauptschule Riemke ...",
+              "ar": "مدرسة ريمكه ...",
+              "options": {
+                "fr": [
+                  "peut être fréquentée par des élèves de tous pays et toutes religions.",
+                  "ne peut être fréquentée que par les élèves d'une religion précise.",
+                  "ne peut accepter que certains élèves."
+                ],
+                "ar": [
+                  "يمكن للطلاب من كل البلدان والأديان الالتحاق بها.",
+                  "تستقبل طلاب ديانة معينة فقط.",
+                  "تقبل طلاباً محددين فقط."
+                ]
+              }
+            },
+            "30": {
+              "fr": "Les salles de classe doivent ...",
+              "ar": "قاعات الصفوف يجب أن ...",
+              "options": {
+                "fr": [
+                  "être gardées propres pendant la pause.",
+                  "être rouvertes par les professeurs après la pause.",
+                  "rester ouvertes pendant les pauses."
+                ],
+                "ar": [
+                  "تبقى نظيفة أثناء الاستراحة.",
+                  "يفتحها المعلمون بعد انتهاء الاستراحة.",
+                  "تبقى مفتوحة خلال الاستراحات."
+                ]
+              }
+            }
+          }
+        },
+        "6": {
+          "title": {
+            "fr": "Compréhension orale (Hören · 4 Parties)",
+            "ar": "فهم المسموع (Hören · 4 أجزاء)"
+          },
+          "instructions": {
+            "fr": "Le module Hören comprend quatre parties. Écoute attentivement les enregistrements et réponds aux questions 1 à 30.",
+            "ar": "يتكون قسم الاستماع من أربعة أجزاء. استمع بانتباه وأجب عن المهام من 1 إلى 30."
+          },
+          "teile": {
+            "1": {
+              "title": {
+                "fr": "Partie 1 : Cinq textes courts (Deux écoutes)",
+                "ar": "الجزء 1: خمسة نصوص قصيرة (الاستماع مرتين)"
+              },
+              "desc": {
+                "fr": "Tu écoutes cinq textes courts deux fois chacun. Réponds à deux questions par texte.",
+                "ar": "ستستمع إلى خمسة نصوص قصيرة، كل نص مرتين. أجب عن سؤالين لكل نص."
+              },
+              "context": {
+                "fr": "Annonce en avion, message vocal de Nele, info trafic du carnaval de Zurich, pub radio pour un camp jeunes au Lammertal, répondeur de la bibliothèque d'Emden.",
+                "ar": "إعلان في الطائرة، رسالة صوتية من نيله، نشرة مرور لكرنفال زيورخ، إعلان إذاعي لمخيم شبابي، واستعلامات مكتبة إمدن."
+              }
+            },
+            "2": {
+              "title": {
+                "fr": "Partie 2 : Présentation sur les plats préparés (Une écoute)",
+                "ar": "الجزء 2: عرض حول الأطعمة الجاهزة (مرة واحدة)"
+              },
+              "desc": {
+                "fr": "Tu écoutes un texte une seule fois. Réponds aux cinq questions en choisissant a, b ou c.",
+                "ar": "ستستمع إلى نص لمرة واحدة فقط. أجب عن المهام الخمس باختيار أ، ب أو ج."
+              },
+              "context": {
+                "fr": "Dans le cadre des journées d'information sur l'alimentation saine, tu assistes à une présentation sur les produits industriels préparés.",
+                "ar": "في إطار أيام التوعية حول الغذاء الصحي تشاهد عرضاً عن الأطعمة الجاهزة وحيل التغليف."
+              }
+            },
+            "3": {
+              "title": {
+                "fr": "Partie 3 : Conversation au café (Une écoute)",
+                "ar": "الجزء 3: محادثة في المقهى (مرة واحدة)"
+              },
+              "desc": {
+                "fr": "Tu écoutes une conversation une seule fois. Les affirmations 16 à 22 sont-elles vraies ou fausses ?",
+                "ar": "ستستمع إلى محادثة مرة واحدة فقط. هل العبارات من 16 إلى 22 صحيحة أم خاطئة؟"
+              },
+              "context": {
+                "fr": "Tu es assis au café et tu entends deux filles, Leonie et Nina, discuter de mode.",
+                "ar": "تجلس في المقهى وتسمع فتاتين، ليوني ونينا، تتحدثان عن الموضة والملابس."
+              }
+            },
+            "4": {
+              "title": {
+                "fr": "Partie 4 : Débat « Sommes-nous plus honnêtes le matin ? » (Deux écoutes)",
+                "ar": "الجزء 4: نقاش «هل نحن أكثر صدقاً في الصباح؟» (مرتين)"
+              },
+              "desc": {
+                "fr": "Tu écoutes une discussion deux fois. Associe chaque affirmation (23–30) à la personne qui la prononce.",
+                "ar": "ستستمع إلى نقاش مرتين. انسب كل عبارة (23–30) إلى المتحدث الصحيح."
+              },
+              "context": {
+                "fr": "L'animatrice du magazine jeunesse s'entretient avec le professeur Faltenbacher et l'étudiante Luzia Pfnür sur une étude sur l'honnêteté selon l'heure de la journée.",
+                "ar": "تتحاور المذيعة مع البروفيسور فالتنباخر والطالبة لوتسيا بفنور حول دراسة عن مدى صدق الناس صباحاً مقارنة بالمساء."
+              }
+            }
+          },
+          "questions": {
+            "h1": {
+              "fr": "L'avion atterrit dans un autre aéroport que prévu.",
+              "ar": "تهبط الطائرة في مطار آخر غير المخطط له.",
+              "text": {
+                "fr": "L'avion atterrit dans un autre aéroport que prévu.",
+                "ar": "تهبط الطائرة في مطار آخر غير المخطط له."
+              }
+            },
+            "h2": {
+              "fr": "Il fait mauvais temps ...",
+              "ar": "الطقس سيء ...",
+              "text": {
+                "fr": "Il fait mauvais temps ...",
+                "ar": "الطقس سيء ..."
+              },
+              "options": {
+                "fr": [
+                  "à Francfort.",
+                  "à l'aéroport de Cologne-Bonn.",
+                  "dans plusieurs aéroports."
+                ],
+                "ar": [
+                  "في فرانكفورت.",
+                  "في مطار كولونيا-بون.",
+                  "في عدة مطارات."
+                ]
+              }
+            },
+            "h3": {
+              "fr": "Les deux filles ont cours de piano.",
+              "ar": "لدى الفتاتين درس بيانو.",
+              "text": {
+                "fr": "Les deux filles ont cours de piano.",
+                "ar": "لدى الفتاتين درس بيانو."
+              }
+            },
+            "h4": {
+              "fr": "Nele voudrait avec Lisa ...",
+              "ar": "تريد نيله مع ليزا ...",
+              "text": {
+                "fr": "Nele voudrait avec Lisa ...",
+                "ar": "تريد نيله مع ليزا ..."
+              },
+              "options": {
+                "fr": [
+                  "aller faire du shopping.",
+                  "aller à une fête.",
+                  "s'entraîner au piano."
+                ],
+                "ar": [
+                  "الذهاب للتسوق.",
+                  "الذهاب إلى حفلة.",
+                  "التدرب على البيانو."
+                ]
+              }
+            },
+            "h5": {
+              "fr": "En raison du carnaval, il y a des changements dans le trafic des trams.",
+              "ar": "بسبب الكرنفال هناك تغييرات في حركة الترام.",
+              "text": {
+                "fr": "En raison du carnaval, il y a des changements dans le trafic des trams.",
+                "ar": "بسبب الكرنفال هناك تغييرات في حركة الترام."
+              }
+            },
+            "h6": {
+              "fr": "Entre Hardplatz et Klusplatz circule ...",
+              "ar": "بين هاردبلاتس وكلوسبلاتس يعمل ...",
+              "text": {
+                "fr": "Entre Hardplatz et Klusplatz circule ...",
+                "ar": "بين هاردبلاتس وكلوسبلاتس يعمل ..."
+              },
+              "options": {
+                "fr": [
+                  "la ligne 8.",
+                  "la ligne 4.",
+                  "la ligne 2."
+                ],
+                "ar": [
+                  "الخط 8.",
+                  "الخط 4.",
+                  "الخط 2."
+                ]
+              }
+            },
+            "h7": {
+              "fr": "Au camp de jeunes, on peut étudier et faire du sport.",
+              "ar": "في مخيم الشباب يمكن الدراسة وممارسة الرياضة.",
+              "text": {
+                "fr": "Au camp de jeunes, on peut étudier et faire du sport.",
+                "ar": "في مخيم الشباب يمكن الدراسة وممارسة الرياضة."
+              }
+            },
+            "h8": {
+              "fr": "La nourriture ...",
+              "ar": "الطعام ...",
+              "text": {
+                "fr": "La nourriture ...",
+                "ar": "الطعام ..."
+              },
+              "options": {
+                "fr": [
+                  "est servie à heures fixes.",
+                  "peut aussi être végétarienne.",
+                  "coûte 26 euros."
+                ],
+                "ar": [
+                  "يُقدم في أوقات ثابتة.",
+                  "يمكن أن يكون نباتياً أيضاً.",
+                  "يكلف 26 يورو."
+                ]
+              }
+            },
+            "h9": {
+              "fr": "La bibliothèque municipale informe sur les nouveaux livres.",
+              "ar": "المكتبة البلدية تُعلم عن الكتب الجديدة.",
+              "text": {
+                "fr": "La bibliothèque municipale informe sur les nouveaux livres.",
+                "ar": "المكتبة البلدية تُعلم عن الكتب الجديدة."
+              }
+            },
+            "h10": {
+              "fr": "On peut emprunter les magazines ...",
+              "ar": "يمكن استعارة المجلات ...",
+              "text": {
+                "fr": "On peut emprunter les magazines ...",
+                "ar": "يمكن استعارة المجلات ..."
+              },
+              "options": {
+                "fr": [
+                  "quatre semaines au total.",
+                  "pas plus de deux semaines.",
+                  "ne pas les emprunter."
+                ],
+                "ar": [
+                  "لأربع أسابيع إجمالاً.",
+                  "ليس أكثر من أسبوعين.",
+                  "لا يمكن استعارتها."
+                ]
+              }
+            },
+            "h11": {
+              "fr": "D'où viennent les ingrédients du gâteau industriel ?",
+              "ar": "من أين تأتي مكونات الكعك الجاهز؟",
+              "text": {
+                "fr": "D'où viennent les ingrédients du gâteau industriel ?",
+                "ar": "من أين تأتي مكونات الكعك الجاهز؟"
+              },
+              "options": {
+                "fr": [
+                  "De la cuisine de grand-mère.",
+                  "De la boulangerie.",
+                  "D'une usine."
+                ],
+                "ar": [
+                  "من مطبخ الجدة.",
+                  "من المخبز.",
+                  "من مصنع."
+                ]
+              }
+            },
+            "h12": {
+              "fr": "La marque « Unser Norden » ...",
+              "ar": "العلامة التجارية «Unser Norden» ...",
+              "text": {
+                "fr": "La marque « Unser Norden » ...",
+                "ar": "العلامة التجارية «Unser Norden» ..."
+              },
+              "options": {
+                "fr": [
+                  "vend uniquement des produits d'Allemagne du Nord.",
+                  "vend du jus d'orange.",
+                  "possède ses propres caféiers."
+                ],
+                "ar": [
+                  "تبيع منتجات من شمال ألمانيا فقط.",
+                  "تبيع عصير البرتقال.",
+                  "تمتلك مزارع قهوة خاصة بها."
+                ]
+              }
+            },
+            "h13": {
+              "fr": "Certaines entreprises écrivent « Bio » sur leurs produits ...",
+              "ar": "تكتب بعض الشركات «عضوي/بيو» على منتجاتها ...",
+              "text": {
+                "fr": "Certaines entreprises écrivent « Bio » sur leurs produits ...",
+                "ar": "تكتب بعض الشركات «عضوي/بيو» على منتجاتها ..."
+              },
+              "options": {
+                "fr": [
+                  "parce que la loi l'autorise.",
+                  "bien que ce ne soient pas des produits bio.",
+                  "parce que leurs produits sont très chers."
+                ],
+                "ar": [
+                  "لأن القانون يسمح بذلك.",
+                  "رغم أنها ليست منتجات عضوية.",
+                  "لأن منتجاتها باهظة الثمن."
+                ]
+              }
+            },
+            "h14": {
+              "fr": "Qu'est-ce que l'astuce du prix ?",
+              "ar": "ما هي حيلة السعر؟",
+              "text": {
+                "fr": "Qu'est-ce que l'astuce du prix ?",
+                "ar": "ما هي حيلة السعر؟"
+              },
+              "options": {
+                "fr": [
+                  "Le même emballage avec moins de contenu.",
+                  "Un nouvel emballage pour l'ancien produit.",
+                  "Moins de contenu à un prix inférieur."
+                ],
+                "ar": [
+                  "نفس العبوة بمحتوى أقل.",
+                  "عبوة جديدة للمنتج القديم.",
+                  "محتوى أقل بسعر أقل."
+                ]
+              }
+            },
+            "h15": {
+              "fr": "Dans le muesli ...",
+              "ar": "في الموسلي ...",
+              "text": {
+                "fr": "Dans le muesli ...",
+                "ar": "في الموسلي ..."
+              },
+              "options": {
+                "fr": [
+                  "il n'y a pas du tout de sucre.",
+                  "il n'y a que des fruits frais.",
+                  "il y a 25 pour cent de sucre."
+                ],
+                "ar": [
+                  "لا يوجد سكر إطلاقاً.",
+                  "توجد فواكه طازجة فقط.",
+                  "توجد نسبة 25 بالمئة من السكر."
+                ]
+              }
+            },
+            "h16": {
+              "fr": "Leonie aime porter des vêtements à la mode.",
+              "ar": "تحب ليوني ارتداء ملابس على الموضة.",
+              "text": {
+                "fr": "Leonie aime porter des vêtements à la mode.",
+                "ar": "تحب ليوني ارتداء ملابس على الموضة."
+              }
+            },
+            "h17": {
+              "fr": "La robe n'était pas chère.",
+              "ar": "لم يكن الفستان غالياً.",
+              "text": {
+                "fr": "La robe n'était pas chère.",
+                "ar": "لم يكن الفستان غالياً."
+              }
+            },
+            "h18": {
+              "fr": "L'article que la fille a lu était dans le journal.",
+              "ar": "المقال الذي قرأته الفتاة كان في الصحيفة.",
+              "text": {
+                "fr": "L'article que la fille a lu était dans le journal.",
+                "ar": "المقال الذي قرأته الفتاة كان في الصحيفة."
+              }
+            },
+            "h19": {
+              "fr": "Les ouvriers en Asie qui cousent les vêtements gagnent très peu.",
+              "ar": "العمال في آسيا الذين يخيطون الملابس يتقاضون أجراً زهيداً جداً.",
+              "text": {
+                "fr": "Les ouvriers en Asie qui cousent les vêtements gagnent très peu.",
+                "ar": "العمال في آسيا الذين يخيطون الملابس يتقاضون أجراً زهيداً جداً."
+              }
+            },
+            "h20": {
+              "fr": "Les filles veulent faire de la publicité pour une marque.",
+              "ar": "تريد الفتاتان عمل إعلان لشركة ملابس مشهورة.",
+              "text": {
+                "fr": "Les filles veulent faire de la publicité pour une marque.",
+                "ar": "تريد الفتاتان عمل إعلان لشركة ملابس مشهورة."
+              }
+            },
+            "h21": {
+              "fr": "Chaque Allemand dépense 1 200 euros par an en vêtements.",
+              "ar": "كل ألماني ينفق 1200 يورو سنوياً على الملابس.",
+              "text": {
+                "fr": "Chaque Allemand dépense 1 200 euros par an en vêtements.",
+                "ar": "كل ألماني ينفق 1200 يورو سنوياً على الملابس."
+              }
+            },
+            "h22": {
+              "fr": "Une amie aimerait avoir la nouvelle robe de Leonie.",
+              "ar": "إحدى الصديقات تود الحصول على فستان ليوني الجديد.",
+              "text": {
+                "fr": "Une amie aimerait avoir la nouvelle robe de Leonie.",
+                "ar": "إحدى الصديقات تود الحصول على فستان ليوني الجديد."
+              }
+            },
+            "h23": {
+              "fr": "L'après-midi, on ment plus souvent que le matin.",
+              "ar": "في فترة ما بعد الظهر يكذب الناس أكثر من الصباح.",
+              "text": {
+                "fr": "L'après-midi, on ment plus souvent que le matin.",
+                "ar": "في فترة ما بعد الظهر يكذب الناس أكثر من الصباح."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h24": {
+              "fr": "Les études en Amérique étaient d'un grand intérêt.",
+              "ar": "كانت الدراسة في أمريكا ذات اهتمام وفائدة كبيرة.",
+              "text": {
+                "fr": "Les études en Amérique étaient d'un grand intérêt.",
+                "ar": "كانت الدراسة في أمريكا ذات اهتمام وفائدة كبيرة."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h25": {
+              "fr": "Les participants à l'expérience étaient des étudiants.",
+              "ar": "كان المشاركون في التجربة من الطلاب.",
+              "text": {
+                "fr": "Les participants à l'expérience étaient des étudiants.",
+                "ar": "كان المشاركون في التجربة من الطلاب."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h26": {
+              "fr": "Un groupe a été testé le matin et un autre l'après-midi.",
+              "ar": "تم اختبار مجموعة صباحاً ومجموعة أخرى بعد الظهر.",
+              "text": {
+                "fr": "Un groupe a été testé le matin et un autre l'après-midi.",
+                "ar": "تم اختبار مجموعة صباحاً ومجموعة أخرى بعد الظهر."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h27": {
+              "fr": "Il est difficile de ne pas mentir une seule fois de toute la journée.",
+              "ar": "من الصعب ألا يكذب الإنسان ولا مرة واحدة طوال اليوم.",
+              "text": {
+                "fr": "Il est difficile de ne pas mentir une seule fois de toute la journée.",
+                "ar": "من الصعب ألا يكذب الإنسان ولا مرة واحدة طوال اليوم."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h28": {
+              "fr": "Les étudiants ont été surpris par les résultats de l'étude.",
+              "ar": "تفاجأ الطلاب بنتائج الدراسة.",
+              "text": {
+                "fr": "Les étudiants ont été surpris par les résultats de l'étude.",
+                "ar": "تفاجأ الطلاب بنتائج الدراسة."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h29": {
+              "fr": "Vers la fin d'une journée d'école, il est plus probable que les enseignants soient plus indulgents.",
+              "ar": "في نهاية اليوم الدراسي تزداد احتمالية أن يكون المعلمون أقل صرامة.",
+              "text": {
+                "fr": "Vers la fin d'une journée d'école, il est plus probable que les enseignants soient plus indulgents.",
+                "ar": "في نهاية اليوم الدراسي تزداد احتمالية أن يكون المعلمون أقل صرامة."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
+                ]
+              }
+            },
+            "h30": {
+              "fr": "Les corrections de copies d'élèves devraient être faites le matin.",
+              "ar": "يجب تصحيح أوراق الطلاب في فترة الصباح.",
+              "text": {
+                "fr": "Les corrections de copies d'élèves devraient être faites le matin.",
+                "ar": "يجب تصحيح أوراق الطلاب في فترة الصباح."
+              },
+              "options": {
+                "fr": [
+                  "Animatrice",
+                  "M. Faltenbacher",
+                  "Luzia"
+                ],
+                "ar": [
+                  "المذيعة",
+                  "السيد فالتنباخر",
+                  "لوتسيا"
                 ]
               }
             }

@@ -1,5 +1,5 @@
 // Service Worker for Zertifikat B1 Prüfungssimulation
-const CACHE_NAME = 'b1-osd-app-v6.1';
+const CACHE_NAME = 'b1-osd-app-v6.3';
 
 const STATIC_ASSETS = [
   './',
@@ -8,6 +8,9 @@ const STATIC_ASSETS = [
   './css/style.css',
   './js/uiLocalization.js',
   './js/script.js',
+  './js/weaknessMistakes.js',
+  './js/examTrapsTrainer.js',
+  './js/readinessPlanner.js',
   './js/aiTutor.js',
   './js/quickWord.js',
   './data/tests-bundle.js',

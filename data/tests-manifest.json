@@ -295,5 +295,16 @@
     "partsCount": 6,
     "questionsCount": 50,
     "fileName": "data/tests/modellsatz-28.json"
+  },
+  {
+    "id": "modellsatz-29",
+    "title": "Modelltest 28 — Zertifikat B1",
+    "badge": "Modelltest 28",
+    "examTitle": "Goethe / ÖSD B1 Prüfungssimulation — Modelltest 28",
+    "examSub": "Lesen (5 Teile) & Hören (4 Teile) · Modelltest 28",
+    "timeTotal": 65,
+    "partsCount": 6,
+    "questionsCount": 60,
+    "fileName": "data/tests/modellsatz-29.json"
   }
 ]

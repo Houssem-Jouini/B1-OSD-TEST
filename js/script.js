@@ -1425,6 +1425,7 @@ function renderPassage(t) {
       </div>
     </div>
     <div class="instruction-box">${instructionsText}</div>
+    ${(window.B1TrapsTrainer && typeof window.B1TrapsTrainer.getStrategyBannerHtml === 'function') ? window.B1TrapsTrainer.getStrategyBannerHtml(t.id) : ''}
   `;
 
   const articlesList = t.articles || (t.article ? [t.article] : null);
@@ -2390,6 +2391,9 @@ function renderQuestions(t) {
         window.scrollTo(0, prevWin);
         updateProgress();
         saveSession();
+        if (window.B1ReadinessPlanner && typeof window.B1ReadinessPlanner.trackActivity === 'function') {
+          window.B1ReadinessPlanner.trackActivity('lesen-answer', { testId: currentTest && currentTest.id, qid });
+        }
       });
     });
 
@@ -2409,6 +2413,9 @@ function renderQuestions(t) {
         window.scrollTo(0, prevWin);
         updateProgress();
         saveSession();
+        if (window.B1ReadinessPlanner && typeof window.B1ReadinessPlanner.trackActivity === 'function') {
+          window.B1ReadinessPlanner.trackActivity('lesen-answer', { testId: currentTest && currentTest.id, qid });
+        }
       });
     });
   }
@@ -2607,6 +2614,9 @@ function renderTeil4(t) {
         window.scrollTo(0, prevWin);
         updateProgress();
         saveSession();
+        if (window.B1ReadinessPlanner && typeof window.B1ReadinessPlanner.trackActivity === 'function') {
+          window.B1ReadinessPlanner.trackActivity('lesen-answer', { testId: currentTest && currentTest.id, qid });
+        }
       });
     });
   }
@@ -3100,6 +3110,9 @@ window.selectHorenAnswer = function(qid, val) {
   renderTabs();
   updateProgress();
   saveSession();
+  if (window.B1ReadinessPlanner && typeof window.B1ReadinessPlanner.trackActivity === 'function') {
+    window.B1ReadinessPlanner.trackActivity('horen-answer', { testId: currentTest && currentTest.id, qid });
+  }
 
   if (q && q.teilPart && t) {
     const partNum = q.teilPart;
@@ -3673,6 +3686,7 @@ function renderHoren(t) {
             <div class="horen-badge">${badgeText}</div>
             <h2 class="horen-main-title">${mainTitleText}</h2>
             <p class="horen-instructions">${instructionsText}</p>
+            ${(window.B1TrapsTrainer && typeof window.B1TrapsTrainer.getStrategyBannerHtml === 'function') ? window.B1TrapsTrainer.getStrategyBannerHtml(6) : ''}
           </div>
           ${renderLangSwitcherHtml('questions', questionsLang)}
         </div>
@@ -4466,6 +4480,9 @@ function syncAllMistakes() {
 }
 
 function updateMistakesNavBadge() {
+  if (window.B1CoachHub && typeof window.B1CoachHub.updateCoachBadges === 'function') {
+    window.B1CoachHub.updateCoachBadges();
+  }
   const badge = document.getElementById('mistakesBadge');
   if (!badge) return;
 
@@ -6052,6 +6069,19 @@ function showResults(moduleType) {
     points: evalData.points,
     pct: evalData.pct
   });
+
+  if (typeof window.recordCoachAttempt === 'function') {
+    window.recordCoachAttempt(
+      currentTest.id,
+      currentTest.badge || currentTest.title,
+      moduleType,
+      evalData.points,
+      evalData.passed
+    );
+  }
+  if (window.B1CoachHub && typeof window.B1CoachHub.updateCoachBadges === 'function') {
+    window.B1CoachHub.updateCoachBadges();
+  }
 
   renderResultsView(moduleType, { scrollTop: true });
 }

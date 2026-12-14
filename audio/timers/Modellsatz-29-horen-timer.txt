@@ -1,0 +1,6 @@
+Beispiel = 00:00
+teil 1 = 01:56
+teil 2 = 11:24
+teil 3 = 16:39
+teil 4 = 21:22
+teil 4 (wiederholung) = 30:06

@@ -63,6 +63,12 @@
           <span>Wortschatz</span>
         </button>
 
+        <button type="button" class="nav-action-btn coach-nav-btn" id="coachHubNavBtn" title="Coach B1 : Points faibles, Erreurs, Pièges & Plan examen">
+          <span>🎯</span>
+          <span id="coachNavLabel">Coach B1</span>
+          <span class="coach-nav-badge" id="coachNavBadge" style="display:none;">0</span>
+        </button>
+
         <a href="fiche-b1.html" class="nav-action-btn b1-fw-nav-btn" id="frequentWordsNavBtn" title="Ouvrir la Fiche de révision Allemand B1 ÖSD en pleine page (Grand texte &amp; Jeux interactifs)" style="text-decoration:none;">
           <span>🔥</span>
           <span>Fiche B1</span>
@@ -169,6 +175,9 @@
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
       <span>📖 Mode Lecture</span>
     </button>
+
+    <!-- Exam Readiness & Countdown Mini Pill -->
+    <button type="button" class="coach-banner-pill" id="coachBannerPill" title="Ouvrir le Plan & Compte à rebours B1">📅 Plan examen</button>
   </div>
 
   <!-- Part Navigation Tabs -->
@@ -272,6 +281,9 @@
           <button type="button" class="btn btn-outline" id="printResultsBtn" onclick="window.print()">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
             <span id="printResultsBtnLabel">Drucken / PDF</span>
+          </button>
+          <button type="button" class="btn btn-outline" id="btnOpenCoachFromResults" onclick="window.B1CoachHub && window.B1CoachHub.open('weakness', 'drill')">
+            🎯 Coach B1 &amp; Erreurs
           </button>
           <button type="button" class="btn btn-outline btn-restart-subtle" id="restartBtn">Modul neu starten</button>
         </div>
@@ -683,6 +695,38 @@
     </button>
   </aside>
 
+  <!-- Unified B1 Coach Hub Dialog (Weaknesses & Mistakes · Traps & Paraphrases · Readiness & Countdown) -->
+  <dialog id="coachHubDialog" class="coach-hub-dialog" closedby="any" aria-labelledby="coachHubTitle">
+    <div class="coach-hub-shell">
+      <header class="coach-hub-header">
+        <div class="coach-hub-title-group">
+          <h1 id="coachHubTitle" class="coach-hub-heading">🎯 Coach B1 — Lesen &amp; Hören</h1>
+          <p id="coachHubSub" class="coach-hub-sub">Analyse tes faiblesses, élimine tes erreurs et prépare le jour J.</p>
+        </div>
+        <button type="button" class="icon-btn modal-close-btn" id="coachHubCloseBtn" aria-label="Fermer Coach B1" title="Fermer (Esc)">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </header>
+
+      <nav class="coach-main-tabs" id="coachHubTabs" role="tablist" aria-label="Sections Coach B1">
+        <button type="button" class="coach-main-tab active" data-ctab="weakness" role="tab" aria-selected="true" autofocus>
+          <span>📊</span>
+          <span class="coach-tab-label">Points Faibles &amp; Erreurs</span>
+        </button>
+        <button type="button" class="coach-main-tab" data-ctab="traps" role="tab" aria-selected="false">
+          <span>🕵️</span>
+          <span class="coach-tab-label">Pièges &amp; Synonymes B1</span>
+        </button>
+        <button type="button" class="coach-main-tab" data-ctab="readiness" role="tab" aria-selected="false">
+          <span>📅</span>
+          <span class="coach-tab-label">Préparation &amp; Plan</span>
+        </button>
+      </nav>
+
+      <div class="coach-hub-body" id="coachHubBody"></div>
+    </div>
+  </dialog>
+
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script src="data/tests-bundle.js?v=3.3"></script>
 <script src="js/vocabularyData.js"></script>
@@ -690,6 +734,9 @@
 <script src="js/dataLoader.js"></script>
 <script src="js/uiLocalization.js"></script>
 <script src="js/script.js"></script>
+<script src="js/weaknessMistakes.js"></script>
+<script src="js/examTrapsTrainer.js"></script>
+<script src="js/readinessPlanner.js"></script>
 <script src="js/aiTutor.js"></script>
 <script src="js/quickWord.js?v=2.7"></script>
 <script src="js/examManager.js"></script>
